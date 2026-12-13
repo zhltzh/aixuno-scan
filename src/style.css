@@ -125,7 +125,7 @@ body {
 }
 
 /* 跨站导航徽章：统一中性色（AIXUNO 规范） */
-.site-net__mark--amber, .site-net__mark--fuchsia, .site-net__mark--sky, .site-net__mark--rose, .site-net__mark--violet, .site-net__mark--blue, .site-net__mark--indigo, .site-net__mark--cyan, .site-net__mark--pink { background: var(--ink); }
+.site-net__mark--amber, .site-net__mark--fuchsia, .site-net__mark--sky, .site-net__mark--rose, .site-net__mark--violet, .site-net__mark--blue, .site-net__mark--indigo, .site-net__mark--cyan, .site-net__mark--pink, .site-net__mark--teal { background: var(--ink); }
 
 .site-network .is-current .site-net__mark {
   box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);

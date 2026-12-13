@@ -8,6 +8,7 @@ export const NETWORK_SITES = [
   { id: 'idphoto', href: 'https://idphoto.aixuno.com/', mark: 'ID', tone: 'pink', key: 'net_idphoto' },
   { id: 'restore', href: 'https://restore.aixuno.com/', mark: 'FIX', tone: 'indigo', key: 'net_restore' },
   { id: 'watermark', href: 'https://watermark.aixuno.com/', mark: 'WM', tone: 'cyan', key: 'net_watermark' },
+  { id: 'devtools', href: 'https://devtools.aixuno.com/', mark: 'DT', tone: 'teal', key: 'net_devtools' },
 ];
 
 const PREFIX = './';
