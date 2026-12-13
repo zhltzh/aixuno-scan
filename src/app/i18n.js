@@ -170,6 +170,10 @@ eco_site_restore: 'Photo Restore',
     eco_desc_restore: 'Restore old photos free — local fixes plus AI deep restoration.',
     eco_site_watermark: 'Watermark Remover',
     eco_desc_watermark: 'Remove watermarks from videos you own.',
+
+    eco_site_devtools: 'Dev Utilities',
+
+    eco_desc_devtools: '40+ browser tools — MD5, hashes, JSON, QR codes, ebook converter and more.',
     footer_note: '100% local processing · no accounts · no uploads',
 
     view_title: 'Your scan',
@@ -413,6 +417,10 @@ eco_site_restore: '老照片修复',
     eco_desc_restore: '免费修复老照片——本地即时修复 + AI 深度修复。',
     eco_site_watermark: '视频去水印',
     eco_desc_watermark: '去除你自有视频中的水印。',
+
+    eco_site_devtools: '开发工具集',
+
+    eco_desc_devtools: '40+ 浏览器小工具——MD5、哈希、JSON、二维码、电子书转换等。',
     footer_note: '100% 本地处理 · 无账号 · 无上传',
 
     view_title: '我的扫描件',
@@ -655,6 +663,10 @@ eco_site_restore: '老照片修复',
     eco_desc_restore: '古い写真を無料で修復——端末内の即時補正と AI による本格修復。',
     eco_site_watermark: '動画の透かし除去',
     eco_desc_watermark: 'あなた自身の動画から透かしを取り除きます。',
+
+    eco_site_devtools: '開発ユーティリティ',
+
+    eco_desc_devtools: '40以上のブラウザツール — MD5、ハッシュ、JSON、QRコード、電子書籍変換など。',
     footer_note: '100% 端末内処理 · アカウントなし · アップロードなし',
 
     view_title: 'スキャンした書類',
@@ -897,6 +909,10 @@ eco_site_restore: '老照片修复',
     eco_desc_restore: '옛날 사진 무료 복원 — 로컬 보정 + AI 딥 복원.',
     eco_site_watermark: '영상 워터마크 제거',
     eco_desc_watermark: '본인 소유 영상의 워터마크를 제거하세요.',
+
+    eco_site_devtools: '개발 유틸리티',
+
+    eco_desc_devtools: '40개 이상의 브라우저 도구 — MD5, 해시, JSON, QR 코드, 전자책 변환 등.',
     footer_note: '100% 로컬 처리 · 계정 없음 · 업로드 없음',
 
     view_title: '스캔 결과',
