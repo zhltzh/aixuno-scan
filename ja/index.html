@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aixuno Scan — 無料のオンライン書類スキャナー・OCR・PDF ツール（端末内処理）</title>
+    <meta
+      name="description"
+      content="スマホの写真がそのままキレイなスキャン書類に：自動で端を検出、傾き補正、補正フィルター、端末上の OCR で PDF や画像として書き出せます。100% 端末内処理、ファイルは一切アップロードされません。"
+    />
+    <meta name="theme-color" content="#070b16" />
+    <link rel="canonical" href="https://scan.aixuno.com/ja/" />
+    <link rel="alternate" hreflang="en" href="https://scan.aixuno.com/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/" />
+    <link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/" />
+    <link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/" />
+    <link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aixuno Scan" />
+    <meta property="og:title" content="Aixuno Scan — 無料のオンライン書類スキャナー" />
+    <meta
+      property="og:description"
+      content="スマホやブラウザでそのまま書類をスキャン：自動検出、マジックフィルター、OCR、複数ページの PDF / PNG 書き出し。ファイルは一切アップロードされません。"
+    />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:url" content="https://scan.aixuno.com/ja/" />
+    <meta property="og:image" content="https://scan.aixuno.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Aixuno Scan",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "url": "https://scan.aixuno.com/ja/",
+        "description": "無料のオンライン書類スキャナー：自動検出、補正フィルター、端末上の OCR と複数ページ PDF / PNG 書き出し。100% 端末内処理。",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+        "isAccessibleForFree": true
+      }
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232563eb'/%3E%3Cpath fill='%23fff' d='M17 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 12H7l2.5-3 2 2.5 2.5-3 3.5 3.5Zm-6.4-4.8a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="preconnect" href="https://hm.baidu.com">
+    <link rel="dns-prefetch" href="https://hm.baidu.com">
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+  <body>
+    <div id="site-network"></div>
+    <header class="topbar">
+      <div class="brand">
+        <a href="https://aixuno.com/ja/">Aixuno</a>
+        <span class="brand-sep">/</span>
+        <span class="brand-current">Scan</span>
+      </div>
+      <nav class="topnav">
+        <a href="#tool" data-i18n="nav_scan">スキャン開始</a>
+        <a href="#how-it-works" data-i18n="nav_how">使い方</a>
+        <a href="#scenes" data-i18n="nav_scenes">活用場面</a>
+        <a href="#compare" data-i18n="nav_compare">サービス比較</a>
+        <a href="#privacy" data-i18n="nav_privacy">プライバシー</a>
+        <a href="#faq" data-i18n="nav_faq">よくある質問</a>
+      </nav>
+      <div class="topbar-right">
+        <div class="privacy-badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 10.5h6c-.5 3.4-2.8 6.4-6 7.7v-7.7H6.2c.3-1.4.8-2.7 1.5-3.8L12 10.5Z"
+            />
+          </svg>
+          <span data-i18n="badge_privacy">端末内で処理 · 何もアップロードしません</span>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="言語">
+          <a class="lang-btn active" href="./index.html" hreflang="ja" aria-current="page">日本語</a>
+          <a class="lang-btn" href="../index.html" hreflang="en">EN</a>
+          <a class="lang-btn" href="../zh/index.html" hreflang="zh-CN">中文</a>
+          <a class="lang-btn" href="../ko/index.html" hreflang="ko-KR">한국어</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="app">
+      <section id="view-empty" class="view">
+        <!-- Hero -->
+        <div class="hero-band">
+          <div class="hero-inner">
+            <div>
+              <span class="hero-eyebrow"><span class="dot"></span><span data-i18n="hero_eyebrow">インストール不要 · ブラウザでそのまま使える</span></span>
+              <h1>
+                <span data-i18n="hero_title_lead">無料のオンライン書類スキャナー</span><br />
+                <span class="grad" data-i18n="hero_title_grad">ファイルをアップロードしないスキャナー</span>
+              </h1>
+              <p class="sub" data-i18n="hero_sub">
+                スマホの写真が、そのままキレイなスキャン書類に。自動で紙の端を検出し、フィルターで鮮明に、OCR で文字も読み取ります。PDF や画像としてワンクリックで書き出せます。処理はすべて端末の中、ずっと無料です。
+              </p>
+              <ul class="hero-badges">
+                <li data-i18n="hero_badge_1">アップロードなし</li>
+                <li data-i18n="hero_badge_2">登録不要</li>
+                <li data-i18n="hero_badge_3">透かしなし</li>
+              </ul>
+              <div class="hero-cta">
+                <a class="btn-hero" href="#tool" data-i18n="hero_cta">スキャンを始める</a>
+                <a class="btn-hero-ghost" href="#how-it-works" data-i18n="hero_cta_learn">使い方を見る</a>
+              </div>
+              <p class="hero-note" data-i18n="hero_note">スマホでもパソコンでも · インストールは一切不要</p>
+            </div>
+            <div class="hero-tool" id="tool">
+              <div class="tool-card">
+                <div id="dropzone" class="dropzone" tabindex="0" role="button"
+                  aria-label="画像をアップロードしてスキャン">
+                  <input id="file-input" type="file" accept="image/*" multiple hidden />
+                  <div class="dz-inner">
+                    <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true">
+                      <path
+                        fill="currentColor"
+                        d="M19 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 12H5l4-5 3 4 3-4 4 5Zm-9.5-6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"
+                      />
+                    </svg>
+                    <p class="dz-main"><strong data-i18n="dz_main_strong">画像をここにドロップ</strong> <span data-i18n="dz_main_rest">またはクリックして選択</span></p>
+                    <p class="dz-hint" data-i18n="dz_hint">JPG · PNG · WebP · 複数ページに対応</p>
+                  </div>
+                </div>
+                <button id="btn-camera" class="btn btn-secondary btn-block btn-camera" data-i18n="btn_camera">カメラで撮影</button>
+                <p class="footnote" data-i18n="footnote_privacy">
+                  画像はすべてこの端末の中だけで処理され、外部へ送信されることはありません。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Steps -->
+        <section class="section" id="how-it-works">
+          <span class="kicker" data-i18n="steps_kicker">使い方</span>
+          <h2 data-i18n="steps_h2">3 ステップで：写真 → スキャン書類</h2>
+          <p class="section-lead" data-i18n="steps_lead">
+            操作を覚える必要はありません。ページを開いて、写真を置いて、ダウンロードするだけ。
+          </p>
+          <div class="steps">
+            <div class="step reveal">
+              <span class="step-num">1</span>
+              <h3 data-i18n="step1_title">写真を追加</h3>
+              <p data-i18n="step1_desc">画像をドラッグ、ファイルを選択、またはカメラで直接撮影。複数ページをまとめて処理できます。</p>
+            </div>
+            <div class="step reveal">
+              <span class="step-num">2</span>
+              <h3 data-i18n="step2_title">調整と補正</h3>
+              <p data-i18n="step2_desc">紙の端は自動検出。四隅を微調整したら、「マジックカラー」や「白黒」などのフィルターでスキャナー品質の仕上がりに。</p>
+            </div>
+            <div class="step reveal">
+              <span class="step-num">3</span>
+              <h3 data-i18n="step3_title">書き出しまたは OCR</h3>
+              <p data-i18n="step3_desc">きれいな複数ページ PDF をダウンロード、ページを PNG や ZIP で保存、または端末上の OCR で文字を書き出し。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Scenes -->
+        <section class="section" id="scenes">
+          <span class="kicker" data-i18n="scenes_kicker">活用場面</span>
+          <h2 data-i18n="scenes_h2">今日は何をスキャンしますか？</h2>
+          <p class="section-lead" data-i18n="scenes_lead">
+            事務書類から講義ノートまで——写真に撮れるものなら、何でもスキャンできます。
+          </p>
+          <div class="scenes">
+            <div class="scene reveal">
+              <div class="scene-icon">🪪</div>
+              <div>
+                <h3 data-i18n="scene1_title">証明書と身分証</h3>
+                <p data-i18n="scene1_desc">パスポート、卒業証書、運転免許証——データは端末に留まり、クラウドには行きません。</p>
+              </div>
+            </div>
+            <div class="scene reveal">
+              <div class="scene-icon">📄</div>
+              <div>
+                <h3 data-i18n="scene2_title">契約書と申込書</h3>
+                <p data-i18n="scene2_desc">署名して、スキャンして、メールで返信。コンビニのコピー機まで行く手間が省けます。</p>
+              </div>
+            </div>
+            <div class="scene reveal">
+              <div class="scene-icon">📝</div>
+              <div>
+                <h3 data-i18n="scene3_title">講義ノート</h3>
+                <p data-i18n="scene3_desc">「白黒」フィルターで手書きをくっきり。さらに OCR でワンクリック text 化。</p>
+              </div>
+            </div>
+            <div class="scene reveal">
+              <div class="scene-icon">🧾</div>
+              <div>
+                <h3 data-i18n="scene4_title">領収書と請求書</h3>
+                <p data-i18n="scene4_desc">経費の領収書を撮っておく。複数ページ PDF で帳簿づけにそのまま使えます。</p>
+              </div>
+            </div>
+            <div class="scene reveal">
+              <div class="scene-icon">🧑‍🏫</div>
+              <div>
+                <h3 data-i18n="scene5_title">ホワイトボード</h3>
+                <p data-i18n="scene5_desc">消される前に会議の要点を撮影。傾きは自動で補正され、まっすぐ読めます。</p>
+              </div>
+            </div>
+            <div class="scene reveal">
+              <div class="scene-icon">📚</div>
+              <div>
+                <h3 data-i18n="scene6_title">書籍とページ</h3>
+                <p data-i18n="scene6_desc">レシピや一節をデータ化。A4 モードでどのページも同じ体裁に揃います。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section" id="features">
+          <span class="kicker" data-i18n="features_kicker">機能</span>
+          <h2 data-i18n="features_h2">スキャナーアプリにできることはすべて——しかもアップロードなし</h2>
+          <div class="features">
+            <div class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v2H3V5Zm0 6h18v2H3v-2Zm0 6h12v2H3v-2Z"/></svg>
+              </div>
+              <h3 data-i18n="feat1_title">自動エッジ検出</h3>
+              <p data-i18n="feat1_desc">斜めの角度、散らかった机、ムラのある光でも、紙の端を自動で見つけます。</p>
+            </div>
+            <div class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h9l5 5v15H6V2Zm8 1.5V8h4.5L14 3.5ZM8 12h8v1.6H8V12Zm0 3.5h8V17H8v-1.5Z"/></svg>
+              </div>
+              <h3 data-i18n="feat2_title">傾き補正</h3>
+              <p data-i18n="feat2_desc">斜めに撮った写真を真上からの見た目に補正。比率は自動、または A4 固定も選べます。</p>
+            </div>
+            <div class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7V3Zm1 4v5l4 2-.8 1.6L11 12.5V7h2Z"/></svg>
+              </div>
+              <h3 data-i18n="feat3_title">5 種類の補正フィルター</h3>
+              <p data-i18n="feat3_desc">「マジックカラー」で影を消し、「白黒」で文字を最大限くっきりと。グレースケールと明るくも選べます。</p>
+            </div>
+            <div class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v3H4V5Zm0 5.5h16v3H4v-3ZM4 16h10v3H4v-3Zm12 0 5 1.5-5 1.5v-3Z"/></svg>
+              </div>
+              <h3 data-i18n="feat4_title">端末上の OCR</h3>
+              <p data-i18n="feat4_desc">日本語・英語・簡体字中国語を端末の中で認識し、.txt / .md として書き出します。そのままメモやエディタに使えます。</p>
+            </div>
+            <div class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h6v2H6v12h4v2H4V4Zm10 0h6v16h-6v-2h4V6h-4V4Z"/></svg>
+              </div>
+              <h3 data-i18n="feat5_title">PDF · PNG · ZIP 書き出し</h3>
+              <p data-i18n="feat5_desc">整った複数ページ PDF、1 ページずつの PNG、または全ページの ZIP——無料・透かしなし。</p>
+            </div>
+            <div class="feature reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 10.5h6c-.5 3.4-2.8 6.4-6 7.7v-7.7H6.2c.3-1.4.8-2.7 1.5-3.8L12 10.5Z"/></svg>
+              </div>
+              <h3 data-i18n="feat6_title">100% 端末内処理</h3>
+              <p data-i18n="feat6_desc">検出、フィルター、OCR、PDF 生成まで、すべてブラウザの中で完結。契約書や身分証明書が端末の外に出ることはありません。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Stats -->
+        <div class="stats-band">
+          <div class="stats reveal">
+            <div class="stat"><b>100%</b><span data-i18n="stat1_d">端末内処理</span></div>
+            <div class="stat"><b>0</b><span data-i18n="stat2_d">バイトのアップロード</span></div>
+            <div class="stat"><b>5</b><span data-i18n="stat3_d">種類の補正フィルター</span></div>
+            <div class="stat"><b>∞</b><span data-i18n="stat4_d">回までスキャンし放題</span></div>
+          </div>
+        </div>
+
+        <!-- Compare -->
+        <section class="section" id="compare">
+          <span class="kicker" data-i18n="compare_kicker">サービス比較</span>
+          <h2 data-i18n="compare_h2">クラウドのスキャナーアプリを使わない理由</h2>
+          <p class="section-lead" data-i18n="compare_lead">
+            有名なスキャナーアプリは、書類を自社サーバーへアップロードします。違いは明らかです：
+          </p>
+          <div class="compare-scroll">
+            <table class="compare">
+              <thead>
+                <tr>
+                  <th data-i18n="compare_col_feature">項目</th>
+                  <th class="col-us" data-i18n="compare_col_us">Aixuno Scan</th>
+                  <th data-i18n="compare_col_cloud">クラウドのスキャナーアプリ</th>
+                  <th data-i18n="compare_col_hw">オフィスの複合機</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="compare_r1">書類が端末の外へ</td>
+                  <td class="col-us yes">✕ <span data-i18n="compare_never">一切なし</span></td>
+                  <td class="no" data-i18n="compare_r1_cloud">クラウドへアップロード</td>
+                  <td class="no">—</td>
+                </tr>
+                <tr>
+                  <td data-i18n="compare_r2">無料・透かしなし</td>
+                  <td class="col-us yes" data-i18n="compare_yes">はい</td>
+                  <td class="no" data-i18n="compare_r2_cloud">サブスク課金 / 透かしあり</td>
+                  <td class="no" data-i18n="compare_r2_hw">ハード＋ソフトのコスト</td>
+                </tr>
+                <tr>
+                  <td data-i18n="compare_r3">OCR が端末で動く</td>
+                  <td class="col-us yes" data-i18n="compare_yes2">はい、この端末上で</td>
+                  <td class="no" data-i18n="compare_r3_cloud">サーバー側で処理</td>
+                  <td class="no" data-i18n="compare_r3_hw">付いていないことが多い</td>
+                </tr>
+                <tr>
+                  <td data-i18n="compare_r4">PDF / PNG / ZIP 書き出し</td>
+                  <td class="col-us yes" data-i18n="compare_yes3">すべて対応</td>
+                  <td class="no" data-i18n="compare_r4_cloud">PDF のみ、上位は有料</td>
+                  <td class="no" data-i18n="compare_r4_hw">メーカー製ソフトが必要</td>
+                </tr>
+                <tr>
+                  <td data-i18n="compare_r5">どんなブラウザでも</td>
+                  <td class="col-us yes" data-i18n="compare_yes4">スマホとパソコン</td>
+                  <td class="no" data-i18n="compare_r5_cloud">アプリのインストールが必要</td>
+                  <td class="no" data-i18n="compare_r5_hw">ドライバーが必要</td>
+                </tr>
+                <tr>
+                  <td data-i18n="compare_r6">機密書類への安心感</td>
+                  <td class="col-us yes" data-i18n="compare_ideal">最適</td>
+                  <td class="no" data-i18n="compare_r6_cloud">まずプライバシーポリシーを確認を</td>
+                  <td class="yes" data-i18n="compare_ok">まあまあ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Privacy -->
+        <section class="section" id="privacy">
+          <div class="privacy-section reveal">
+            <h2 data-i18n="privacy_h2">書類は、あなたの端末に留まります</h2>
+            <p class="privacy-sub" data-i18n="privacy_sub">
+              クラウドのスキャンツールと違い、Aixuno Scan には送り先のサーバーがそもそも存在しません。エッジ検出から OCR まで、すべての処理がブラウザのタブの中で完結します。
+            </p>
+            <ul class="privacy-list">
+              <li data-i18n="privacy_li_1">アカウント不要・登録不要・書類の追跡もなし</li>
+              <li data-i18n="privacy_li_2">初回読み込み後はオフラインでも動作（OCR モデルはブラウザがキャッシュ）</li>
+              <li data-i18n="privacy_li_3">契約書、身分証明書、医療記録などの機微な書類に安心して使えます</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Ecosystem -->
+        <section class="section" id="ecosystem">
+          <span class="kicker" data-i18n="eco_eyebrow">Aixuno ツール群</span>
+          <h2 data-i18n="eco_title">9 つの無料ツール、1 つのエコシステム</h2>
+          <p class="section-lead" data-i18n="eco_lead">
+            スキャンはその一つ。すべてのツールが無料・登録不要で、端末内で済むものは端末内で処理します。
+          </p>
+          <div class="eco-grid">
+            <a class="eco-card" href="https://aixuno.com/ja/"><span class="site-net__mark site-net__mark--amber">MD</span><strong data-i18n="eco_site_md">Markdown 変換</strong><span class="eco-desc" data-i18n="eco_desc_md">AI の回答を Word・PDF・きれいな Markdown に変換。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <a class="eco-card" href="https://image.aixuno.com/"><span class="site-net__mark site-net__mark--fuchsia">IMG</span><strong data-i18n="eco_site_img">画像一括処理</strong><span class="eco-desc" data-i18n="eco_desc_img">ブラウザの中で画像を一括変換・リサイズ・最適化。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <a class="eco-card" href="https://compress.aixuno.com/"><span class="site-net__mark site-net__mark--sky">ZIP</span><strong data-i18n="eco_site_zip">ファイル圧縮</strong><span class="eco-desc" data-i18n="eco_desc_zip">画像と書類を圧縮して、共有を速く。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <a class="eco-card" href="https://pdf.aixuno.com/"><span class="site-net__mark site-net__mark--rose">PDF</span><strong data-i18n="eco_site_pdf">PDF ツール</strong><span class="eco-desc" data-i18n="eco_desc_pdf">シンプルで使いやすいブラウザの PDF ツール。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <a class="eco-card" href="https://bg.aixuno.com/"><span class="site-net__mark site-net__mark--violet">BG</span><strong data-i18n="eco_site_bg">AI 背景除去</strong><span class="eco-desc" data-i18n="eco_desc_bg">AI で画像の背景を一瞬で削除。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <span class="eco-card is-current" aria-current="page"><span class="site-net__mark site-net__mark--blue">DOC</span><strong data-i18n="eco_site_scan">書類スキャン</strong><span class="eco-desc" data-i18n="eco_desc_scan">スマホの写真が鮮明なスキャン書類に。端末上の OCR で PDF 化。</span></span>
+            <a class="eco-card" href="https://idphoto.aixuno.com/"><span class="site-net__mark site-net__mark--pink">ID</span><strong data-i18n="eco_site_idphoto">証明写真</strong><span class="eco-desc" data-i18n="eco_desc_idphoto">規格に合った証明写真をワンクリックで。背景色とサイズも選べます。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <a class="eco-card" href="https://restore.aixuno.com/"><span class="site-net__mark site-net__mark--indigo">FIX</span><strong data-i18n="eco_site_restore">古い写真の修復</strong><span class="eco-desc" data-i18n="eco_desc_restore">古い写真を無料で修復——端末内の即時補正と AI による本格修復。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+            <a class="eco-card" href="https://watermark.aixuno.com/"><span class="site-net__mark site-net__mark--cyan">WM</span><strong data-i18n="eco_site_watermark">動画の透かし除去</strong><span class="eco-desc" data-i18n="eco_desc_watermark">あなた自身の動画から透かしを取り除きます。</span><em class="eco-go" aria-hidden="true">↗</em></a>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+          <span class="kicker" data-i18n="faq_kicker">よくある質問</span>
+          <h2 class="center" data-i18n="faq_h2">よくある質問</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary data-i18n="faq1_q">Aixuno Scan は本当に無料ですか？</summary>
+              <p data-i18n="faq1_a">はい。OCR、PDF と画像の書き出しを含むすべての機能が無料で、透かしも登録もありません。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq2_q">書類はサーバーにアップロードされますか？</summary>
+              <p data-i18n="faq2_a">いいえ。エッジ検出、補正、OCR、PDF 生成はすべてブラウザの中で動きます。ページを読み込んだ後は、インターネットを切っても使えます。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq3_q">どの画像形式に対応していますか？</summary>
+              <p data-i18n="faq3_a">JPG、PNG、WebP に対応。スマホの写真、スクリーンショット、ファイルのどれでもよく、端末のカメラで直接撮影もできます。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq4_q">どの形式で書き出せますか？</summary>
+              <p data-i18n="faq4_a">複数ページ PDF、1 ページずつの PNG、全ページの ZIP、そして OCR のテキスト（.txt / .md）。すべて透かしなしです。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq5_q">OCR はどの言語に対応していますか？</summary>
+              <p data-i18n="faq5_a">日本語＋英語、英語のみ、簡体字中国語＋英語に対応しています。認識はすべてあなたの端末上で行われます。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq6_q">スマホでも使えますか？</summary>
+              <p data-i18n="faq6_a">はい。ページは完全にレスポンシブで、モバイルブラウザではカメラ撮影にも対応します（HTTPS が必要で、ホストされたサイトでは標準で提供されます）。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq7_q">スキャンした書類を商用利用できますか？</summary>
+              <p data-i18n="faq7_a">はい。スキャンしたのはあなた自身の書類です。書き出した後の使い方は自由で、当方はいかなる権利も主張しません。</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq8_q">CamScanner などのスキャナーアプリと何が違いますか？</summary>
+              <p data-i18n="faq8_a">クラウドへのアップロードなし、アカウントなし、透かしなし、サブスクなし。その代わり、モアレ除去や指の映り込み修復などの高度な AI 補正はありませんが、スキャンと OCR の基本機能は十分に使えます。</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta-band">
+          <div class="cta-card reveal">
+            <h2 data-i18n="cta_h2">最初の一枚、スキャンしてみませんか？</h2>
+            <p data-i18n="cta_sub">無料 · 端末内処理 · 登録不要。20 秒で終わります。</p>
+            <a class="btn-hero" href="#tool" data-i18n="cta_btn">今すぐスキャンを始める</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-pages" class="view" hidden>
+        <div class="tool-head">
+          <h1 class="view-title" data-i18n="view_title">スキャンした書類</h1>
+          <div class="ocr-bar" style="margin-top: 12px">
+            <label for="ocr-lang" data-i18n="ocr_label">OCR の認識言語</label>
+            <select id="ocr-lang"></select>
+          </div>
+        </div>
+        <div class="tool-inner" style="padding-top: 20px">
+          <div id="page-grid" class="page-grid"></div>
+          <div class="actions-row" style="margin-top: 20px">
+            <button id="btn-add-more" class="btn btn-secondary" data-i18n="btn_add_pages">ページを追加</button>
+            <button id="btn-clear" class="btn btn-danger" data-i18n="btn_clear">すべて消す</button>
+            <button id="btn-export-images" class="btn btn-secondary" data-i18n="btn_export_images">画像をダウンロード</button>
+            <button id="btn-export" class="btn btn-primary" data-i18n="btn_export">PDF をダウンロード</button>
+          </div>
+          <p id="page-count" class="footnote"></p>
+        </div>
+      </section>
+
+      <section id="view-ocr" class="ocr-modal" hidden>
+        <div class="ocr-panel">
+          <div class="ocr-head">
+            <span class="ocr-title" data-i18n="ocr_title">認識結果</span>
+            <span id="ocr-confidence" class="ocr-conf"></span>
+            <button id="btn-ocr-close" class="icon-btn" aria-label="閉じる">✕</button>
+          </div>
+          <textarea id="ocr-text" spellcheck="false"></textarea>
+          <div class="ocr-actions">
+            <button id="btn-ocr-copy" class="btn btn-secondary" data-i18n="btn_copy">コピー</button>
+            <button id="btn-ocr-txt" class="btn btn-secondary" data-i18n="btn_txt">.txt をダウンロード</button>
+            <button id="btn-ocr-md" class="btn btn-primary" data-i18n="btn_md">.md をダウンロード</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-editor" class="editor" hidden>
+        <div class="editor-top">
+          <button id="btn-editor-cancel" class="btn btn-ghost" data-i18n="btn_cancel">キャンセル</button>
+          <span id="editor-title" class="editor-title"></span>
+          <button id="btn-editor-done" class="btn btn-primary" data-i18n="btn_done">完了</button>
+        </div>
+        <div class="editor-canvas-wrap">
+          <canvas id="editor-canvas"></canvas>
+          <div id="editor-status" class="editor-status"></div>
+          <div id="editor-preview-box" class="editor-preview-box">
+            <span class="editor-preview-label" data-i18n="preview_label">プレビュー</span>
+            <img id="editor-preview" alt="スキャンのプレビュー" hidden />
+          </div>
+        </div>
+        <div class="editor-toolbar">
+          <div id="filter-bar" class="filter-bar"></div>
+          <div class="ratio-bar">
+            <label class="chip"><input type="radio" name="ratio" value="original" checked /><span data-i18n="ratio_auto">自動</span></label>
+            <label class="chip"><input type="radio" name="ratio" value="a4" /><span data-i18n="ratio_a4">A4</span></label>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-camera" class="camera" hidden>
+        <video id="camera-video" autoplay playsinline muted></video>
+        <div class="camera-top">
+          <button id="btn-camera-cancel" class="btn btn-ghost" aria-label="カメラを閉じる">✕</button>
+        </div>
+        <div class="camera-bottom">
+          <button id="btn-shutter" class="shutter" aria-label="撮影"></button>
+        </div>
+      </section>
+
+      <div id="busy" class="busy" hidden>
+        <div class="spinner" role="progressbar" aria-label="処理中"></div>
+        <p id="busy-text">処理中…</p>
+      </div>
+      <div id="toast" class="toast" role="status" hidden></div>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-brand">Aixuno <span class="grad">Scan</span></p>
+      <p class="footer-tag" data-i18n="footer_tag">スキャン、補正、文字認識をブラウザの中だけで完結させます。</p>
+      <div id="footer-sites"></div>
+      <div id="footer-pages"></div>
+      <p class="footer-note" data-i18n="footer_note">100% 端末内処理 · アカウントなし · アップロードなし</p>
+    </footer>
+
+    <script type="module" src="/src/app/main.js"></script>
+  </body>
+</html>

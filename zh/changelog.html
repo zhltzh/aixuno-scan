@@ -9,6 +9,7 @@
     <link rel="canonical" href="https://scan.aixuno.com/zh/changelog.html" />
     <link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/changelog.html" />
     <link rel="alternate" hreflang="en" href="https://scan.aixuno.com/changelog.html" />
+    <link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/changelog.html" />
     <link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/changelog.html" />
     <meta property="og:url" content="https://scan.aixuno.com/zh/changelog.html" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232563eb'/%3E%3Cpath fill='%23fff' d='M17 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 12H7l2.5-3 2 2.5 2.5-3 3.5 3.5Zm-6.4-4.8a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8Z'/%3E%3C/svg%3E" />
@@ -40,9 +41,11 @@ var _hmt = _hmt || [];
         <a href="./index.html#faq" data-i18n="nav_faq">常见问题</a>
       </nav>
       <div class="topbar-right">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
         <div class="lang-switch" id="lang-switch" role="group" aria-label="语言">
           <a class="lang-btn active" href="./changelog.html" hreflang="zh-CN" aria-current="page">中文</a>
           <a class="lang-btn" href="../changelog.html" hreflang="en">EN</a>
+          <a class="lang-btn" href="../ko/changelog.html" hreflang="ko-KR">한국어</a>
         </div>
       </div>
     </header>
@@ -52,6 +55,7 @@ var _hmt = _hmt || [];
         <p class="updated">最近更新：2026 年 11 月</p>
         <h2>2026 年 11 月</h2>
         <ul>
+          <li>新增韩语版界面，OCR 支持韩语＋英文识别。</li>
           <li>新增 Aixuno 跨站导航栏，从任意页面都能直接跳转到生态内的其他工具。</li>
           <li>新增关于、联系、隐私、条款、免责声明与更新日志页面。</li>
           <li>移除已下线的「AI 工具」入口，并更新全部生态链接。</li>

@@ -7,6 +7,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/about.html"/>
   </url>
   <url>
@@ -16,6 +17,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/changelog.html"/>
   </url>
   <url>
@@ -25,6 +27,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/contact.html"/>
   </url>
   <url>
@@ -34,6 +37,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/disclaimer.html"/>
   </url>
   <url>
@@ -43,6 +47,7 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/"/>
   </url>
   <url>
@@ -52,6 +57,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/privacy.html"/>
   </url>
   <url>
@@ -61,6 +67,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/terms.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/terms.html"/>
   </url>
   <url>
@@ -70,6 +77,7 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/"/>
   </url>
   <url>
@@ -79,6 +87,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/about.html"/>
   </url>
   <url>
@@ -88,6 +97,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/changelog.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/changelog.html"/>
   </url>
   <url>
@@ -97,6 +107,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/contact.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/contact.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/contact.html"/>
   </url>
   <url>
@@ -106,6 +117,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/disclaimer.html"/>
   </url>
   <url>
@@ -115,6 +127,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/privacy.html"/>
   </url>
   <url>
@@ -124,6 +137,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/terms.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/terms.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/terms.html"/>
   </url>
   <url>
@@ -133,6 +147,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/index.html"/>
   </url>
   <url>
@@ -142,6 +157,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/index.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/index.html"/>
   </url>
   <url>
@@ -151,6 +167,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/paper-to-pdf-scan.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html"/>
   </url>
   <url>
@@ -160,6 +177,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/paper-to-pdf-scan.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html"/>
   </url>
   <url>
@@ -169,6 +187,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/ocr-editable-text.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/ocr-editable-text.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/ocr-editable-text.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/ocr-editable-text.html"/>
   </url>
   <url>
@@ -178,6 +197,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/ocr-editable-text.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/ocr-editable-text.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/ocr-editable-text.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/ocr-editable-text.html"/>
   </url>
   <url>
@@ -187,6 +207,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/scan-id-card.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/scan-id-card.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/scan-id-card.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/scan-id-card.html"/>
   </url>
   <url>
@@ -196,6 +217,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/scan-id-card.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/scan-id-card.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/scan-id-card.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/scan-id-card.html"/>
   </url>
   <url>
@@ -205,6 +227,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/remove-shadow-clear.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/remove-shadow-clear.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/remove-shadow-clear.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/remove-shadow-clear.html"/>
   </url>
   <url>
@@ -214,6 +237,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/remove-shadow-clear.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/remove-shadow-clear.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/remove-shadow-clear.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/remove-shadow-clear.html"/>
   </url>
   <url>
@@ -223,6 +247,7 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/multi-page-pdf.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/multi-page-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/multi-page-pdf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/multi-page-pdf.html"/>
   </url>
   <url>
@@ -232,6 +257,150 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/multi-page-pdf.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/multi-page-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/multi-page-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/multi-page-pdf.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/about.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/about.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/changelog.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/changelog.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/contact.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/disclaimer.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/privacy.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/terms.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/guides/index.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/index.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/paper-to-pdf-scan.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/guides/paper-to-pdf-scan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/guides/ocr-editable-text.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/ocr-editable-text.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/guides/ocr-editable-text.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/ocr-editable-text.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/ocr-editable-text.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/ocr-editable-text.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/guides/scan-id-card.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/scan-id-card.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/guides/scan-id-card.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/scan-id-card.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/scan-id-card.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/scan-id-card.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/guides/remove-shadow-clear.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/remove-shadow-clear.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/guides/remove-shadow-clear.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/remove-shadow-clear.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/remove-shadow-clear.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/remove-shadow-clear.html"/>
+  </url>
+  <url>
+    <loc>https://scan.aixuno.com/ko/guides/multi-page-pdf.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/multi-page-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scan.aixuno.com/ja/guides/multi-page-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/multi-page-pdf.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/multi-page-pdf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/multi-page-pdf.html"/>
   </url>
 </urlset>

@@ -22,6 +22,7 @@ const jobs = [
   // 语言数据（4.0.0 标准 LSTM 版）
   ['@tesseract.js-data/eng/4.0.0/eng.traineddata.gz', 'public/tessdata/eng.traineddata.gz'],
   ['@tesseract.js-data/chi_sim/4.0.0/chi_sim.traineddata.gz', 'public/tessdata/chi_sim.traineddata.gz'],
+  ['@tesseract.js-data/kor/4.0.0/kor.traineddata.gz', 'public/tessdata/kor.traineddata.gz'],
 ];
 
 let copied = 0;

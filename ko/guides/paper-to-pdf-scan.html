@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>휴대폰으로 종이 문서를 PDF로 스캔하는 방법(3분)</title>
+    <meta name="description" content="스캐너 없이 휴대폰만으로 종이 문서를 깔끔한 PDF로. 자동 가장자리 인식, 원근 보정, 보정 필터까지 전부 브라우저에서 로컬 처리됩니다." />
+    <meta name="theme-color" content="#070b16" />
+    <link rel="canonical" href="https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/paper-to-pdf-scan.html" />
+    <link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html" />
+    <link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html" />
+    <link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/paper-to-pdf-scan.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aixuno Scan" />
+    <meta property="og:title" content="휴대폰으로 종이 문서를 PDF로 스캔하는 방법(3분)" />
+    <meta property="og:description" content="스캐너 없이 휴대폰만으로 종이 문서를 깔끔한 PDF로. 자동 가장자리 인식, 원근 보정, 보정 필터까지 전부 브라우저에서 로컬 처리됩니다." />
+    <meta property="og:url" content="https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html" />
+    <meta property="og:image" content="https://scan.aixuno.com/og-image.png" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232563eb'/%3E%3Cpath fill='%23fff' d='M17 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 12H7l2.5-3 2 2.5 2.5-3 3.5 3.5Zm-6.4-4.8a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="preconnect" href="https://hm.baidu.com">
+    <link rel="dns-prefetch" href="https://hm.baidu.com">
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to Scan Paper Documents to PDF on Your Phone (3 Minutes)","description":"No scanner needed: turn paper documents into a clean PDF with your phone using auto edge detection, perspective correction and enhancement filters.","url":"https://scan.aixuno.com/ko/guides/paper-to-pdf-scan.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://scan.aixuno.com/guides/paper-to-pdf-scan.html"},"inLanguage":"ko-KR","datePublished":"2026-11-23","dateModified":"2026-11-23","author":{"@type":"Organization","name":"Aixuno Scan","url":"https://scan.aixuno.com/"},"publisher":{"@type":"Organization","name":"Aixuno Scan","url":"https://scan.aixuno.com/"},"image":"https://scan.aixuno.com/og-image.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a phone scan paper documents to PDF without a scanner?","acceptedAnswer":{"@type":"Answer","text":"Yes. Photograph the page, let an online scanner detect the edges and correct perspective, apply an enhancement filter, then export a PDF. The result is close to a flatbed scan for contracts, invoices and certificates."}},{"@type":"Question","name":"Are my scanned documents uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"Not with Aixuno Scan. Cropping, filtering, OCR and PDF generation all run locally in your browser, so the file never leaves your device."}},{"@type":"Question","name":"How do I scan several pages into one PDF?","acceptedAnswer":{"@type":"Answer","text":"Select multiple photos at once or capture pages in a row, confirm the crop and filter for each page, then export PDF to merge everything into a single multi-page document."}},{"@type":"Question","name":"Can I print or email the resulting PDF?","acceptedAnswer":{"@type":"Answer","text":"Yes. The export is a standard PDF that can be printed, attached to an email, or uploaded to any portal that accepts documents."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://scan.aixuno.com/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://scan.aixuno.com/guides/index.html"},{"@type":"ListItem","position":3,"name":"Scan paper documents to PDF","item":"https://scan.aixuno.com/guides/paper-to-pdf-scan.html"}]}]}</script>
+  </head>
+  <body>
+    <div id="site-network"></div>
+    <header class="topbar">
+      <div class="brand">
+        <a href="../index.html">Aixuno</a>
+        <span class="brand-sep">/</span>
+        <span class="brand-current">Scan</span>
+      </div>
+      <nav class="topnav">
+        <a href="../index.html" data-i18n="nav_scan">Scan</a>
+        <a href="../index.html#how-it-works" data-i18n="nav_how">How it works</a>
+        <a href="./index.html" data-i18n="nav_guides">Guides</a>
+        <a href="../index.html#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+      <div class="topbar-right">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+          <a class="lang-btn" href="../../guides/paper-to-pdf-scan.html" hreflang="en">EN</a>
+          <a class="lang-btn" href="../../zh/guides/paper-to-pdf-scan.html" hreflang="zh-CN">中文</a>
+          <a class="lang-btn active" href="./paper-to-pdf-scan.html" hreflang="ko-KR" aria-current="page">한국어</a>
+        </div>
+      </div>
+    </header>
+        <main id="app">
+      <section class="prose-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">홈</a>
+          <span aria-hidden="true">›</span>
+          <a href="./index.html">가이드</a>
+          <span aria-hidden="true">›</span>
+          <span>종이 문서를 PDF로 스캔</span>
+        </nav>
+        <article>
+          <h1>휴대폰으로 종이 문서를 PDF로 스캔하는 방법</h1>
+          <p class="updated">2026년 11월 업데이트 · 읽는 데 약 6분</p>
+          <p class="lead">
+            종이 문서를 PDF로 스캔하는 데 평판 스캐너는 필요 없습니다. 휴대폰과 적당한 조명, 브라우저 기반 스캐너면 충분합니다: 사진을 찍고, 도구가 페이지 가장자리를 인식해 원근을 보정한 뒤 PDF로 내보내면 됩니다. 한 장은 보통 3분 안에 끝납니다. 아래 작업 흐름은 계약서, 인보이스, 자격증, 책 페이지, 손글씨 노트 모두에 적용되며 — 모든 처리가 기기 안에서 이루어져 아무것도 업로드되지 않습니다.
+          </p>
+
+          <h2>그냥 사진이 스캔본이 될 수 없는 이유</h2>
+          <p>
+            카메라 사진을 스캔본이라고 부르는 것이 문서가 반려되는 이유입니다. 종이를 찍은 휴대폰 사진에는 보통 다섯 가지 문제가 있습니다:
+          </p>
+          <ul>
+            <li><strong>페이지가 기울어 있음.</strong> 손으로 찍은 사진은 수평이 잘 안 맞아 종이가 사다리꼴이 됩니다 — 읽기 흉하고 인화도 어색합니다.</li>
+            <li><strong>배경이 따라 들어옴.</strong> 나뭇결, 마우스, 가장자리의 엄지손가락 — 공식 문서에 있을 것이 아닙니다.</li>
+            <li><strong>강한 그림자.</strong> 손이 광원을 가리면 페이지 한쪽이 어두워지고, 그라데이션에 글씨가 파묻힙니다.</li>
+            <li><strong>누런·회색빛 색조.</strong> 따뜻한 실내 조명은 흰 종이를 베이지로 만들고, 인화 시 색이 틀어집니다.</li>
+            <li><strong>파일이 큼.</strong> 휴대폰 사진 한 장이 수 MB인 경우가 많고, 열 장이면 대부분의 메일 첨부 한도를 넘어버립니다.</li>
+          </ul>
+          <p>
+            스캐너 앱이 정확히 이 문제들을 처리합니다: 종이의 네 모서리를 찾고, 사다리꼴을 다시 직사각형으로 펴고, 배경을 잘라내고, 페이지를 깨끗한 흑백 대비로 밀어붙이고, 결과를 적당한 크기의 PDF로 압축합니다. 이용자의 몫은 클릭 몇 번입니다.
+          </p>
+
+          <h2>전체 작업 흐름</h2>
+          <ol>
+            <li>
+              <strong>고른 조명 아래 페이지를 평평하게 놓기.</strong> 어둡고 단색 책상이 가장 좋고, 종이 주위에 약간의 여백을 두세요. 창가의 확산된 자연광이 강한 천장등보다 낫고, 종이 위로 떨어지는 자기 그림자를 조심하세요.
+            </li>
+            <li>
+              <strong>급경사가 아니라 정면으로 찍기.</strong> 휴대폰을 페이지와 대략 평행하게 두고, 종이 전체에 배경이 조금 들어가게 담으세요. 살짝 기운 정면 촬영은 넓은 사선 촬영보다 보정이 훨씬 쉽습니다.
+            </li>
+            <li>
+              <strong>도구가 가장자리를 인식하게 두기.</strong> 업로드하면 스캐너가 네 모서리를 자동으로 표시합니다. 인식이 밀리면 핸들을 실제 모서리로 드래그하세요 — 그 10초가 최종 품질을 정합니다.
+            </li>
+            <li>
+              <strong>내용에 맞는 필터 고르기.</strong> 흑백은 글자만 있는 페이지에 가장 선명한 복사 느낌을 줍니다. 매직 컬러는 그림자를 누르면서 도장·서명·색 필기를 살립니다. 회색조는 누런 종이와 오래된 출력물에 어울립니다.
+            </li>
+            <li>
+              <strong>비율을 정하고 내보내기.</strong> 인화용이면 A4를, 원본 레이아웃을 유지하려면 자동을 고르세요. 여러 페이지는 매 장을 확인한 뒤 한 번만 내보내면 됩니다 — 페이지 순서는 추가한 순서를 따릅니다.
+            </li>
+          </ol>
+
+          <h2>Aixuno Scan으로 해보기</h2>
+          <p>
+            Aixuno Scan이 정확히 이 흐름을 따릅니다. 페이지를 열고 사진을 올리거나 카메라로 찍으면, 도구가 가장자리를 인식하고 원근을 보정합니다. 편집기에서 모서리를 다듬고, 매직 컬러·회색조·흑백·밝게를 오가며 고른 뒤 PDF로 내보내세요. 계정도, 워터마크도, 업로드도 없습니다 — 크롭, 필터, OCR, PDF 생성이 전부 브라우저 안에서 이루어집니다.
+          </p>
+          <div class="guide-cta">
+            <p><strong>바로 해보기:</strong> 아무 종이 문서나 찍어서 30초 만에 깨끗한 스캔본이 되는지 확인해 보세요.</p>
+            <a class="btn btn-primary" href="../index.html#tool">문서 스캔 시작</a>
+          </div>
+
+          <h2>스캔본을 전문가급으로 만드는 세 가지 디테일</h2>
+          <h3>1. 충분한 해상도, 그 이상은 불필요</h3>
+          <p>
+            A4 페이지는 150–200 DPI 사이에서 인화해도 선명하며, 이 정도면 한 장이 수백 KB 수준에 머뭅니다. 해상도가 더 높으면 파일이 커지고, 큰 파일은 업로드 한도에 걸립니다.
+          </p>
+          <h3>2. PDF 하나에는 한 종류의 문서</h3>
+          <p>
+            계약서와 인보이스를 한 파일에 섞으면 나중에 찾고 나누기가 고통스럽습니다. 용도별로 나눠 스캔하고, 파일명에 날짜와 종류를 넣으세요. 예: <em>2026-11 임대계약서.pdf</em>.
+          </p>
+          <h3>3. 보관 전에 OCR 돌리기</h3>
+          <p>
+            나중에 내용을 검색할 계획이라면 내보내기 전 각 페이지에 OCR을 돌리고, 인식된 텍스트를 TXT나 Markdown으로 PDF 옆에 저장하세요. PDF는 보관본, 텍스트는 색인이 됩니다.
+          </p>
+
+          <section class="guide-faq">
+            <h2>자주 묻는 질문</h2>
+            <h3>스캐너 없이 휴대폰으로 종이 문서를 PDF로 만들 수 있나요?</h3>
+            <p>네. 페이지를 찍고, 온라인 스캐너가 가장자리를 인식해 원근을 보정하게 두고, 보정 필터를 적용한 뒤 PDF로 내보내세요. 계약서·인보이스·자격증은 평판 스캐너에 가까운 결과를 얻을 수 있습니다.</p>
+            <h3>스캔한 문서가 서버로 올라가나요?</h3>
+            <p>Aixuno Scan은 그렇지 않습니다. 크롭, 필터, OCR, PDF 생성이 모두 브라우저에서 로컬로 실행되어 파일이 기기를 벗어나지 않습니다.</p>
+            <h3>여러 장을 하나의 PDF로 스캔하려면요?</h3>
+            <p>사진을 한 번에 여러 장 선택하거나 카메라로 연속 촬영하고, 매 페이지의 크롭과 필터를 확인한 뒤 PDF를 한 번만 내보내면 하나의 다중 페이지 문서로 합쳐집니다.</p>
+            <h3>결과 PDF를 인화하거나 메일로 보낼 수 있나요?</h3>
+            <p>네. 내보내기 결과는 표준 PDF라 인화할 수 있고, 메일에 첨부하거나 문서를 받는 어떤 포털에도 올릴 수 있습니다.</p>
+          </section>
+
+          <section class="related">
+            <h2>이어서 읽기</h2>
+            <ul>
+              <li><a href="./multi-page-pdf.html">여러 장을 하나의 PDF로 스캔하는 방법</a></li>
+              <li><a href="./ocr-editable-text.html">OCR로 스캔본을 편집 가능한 텍스트로 만들기</a></li>
+              <li><a href="./remove-shadow-clear.html">그림자를 없애고 스캔본을 선명하게 만들기</a></li>
+            </ul>
+          </section>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p class="footer-brand">Aixuno <span class="grad">Scan</span></p>
+      <p class="footer-tag" data-i18n="footer_tag">Scan, enhance, and OCR documents — locally in your browser.</p>
+      <div id="footer-sites"></div>
+      <div id="footer-pages"></div>
+      <p class="footer-note" data-i18n="footer_note">100% local processing · no accounts · no uploads</p>
+    </footer>
+    <script type="module">
+      import { applyStaticTexts } from '/src/app/i18n.js';
+      import { renderSiteNetwork, renderFooterNav } from '/src/app/network.js';
+      renderSiteNetwork('scan');
+      renderFooterNav('scan', '../');
+      applyStaticTexts();
+    </script>
+  </body>
+</html>

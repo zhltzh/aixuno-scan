@@ -185,4 +185,15 @@ Disallow: /*?*from=
 # 不设置 Crawl-delay：静态站由搜索引擎自行决定抓取频率，避免拖慢收录。
 Sitemap: https://scan.aixuno.com/sitemap.xml
 
+
+# 한국 검색 엔진: Naver(Yeti) / Daum(Daumoa·scoutjet)
+User-agent: Yeti
+Allow: /
+Disallow: /api/
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: scoutjet
+Allow: /
 # 本文件仅适用于 scan.aixuno.com。

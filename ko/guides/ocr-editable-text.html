@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OCR로 스캔본을 편집 가능한 텍스트로 바꾸는 방법</title>
+    <meta name="description" content="스캔본은 이미지일 뿐——텍스트를 선택하거나 검색할 수 없습니다. OCR이 스캔본을 편집 가능한 텍스트로 바꾸고 TXT·Markdown으로 저장하는 방법, 전부 브라우저에서 로컬 처리." />
+    <meta name="theme-color" content="#070b16" />
+    <link rel="canonical" href="https://scan.aixuno.com/ko/guides/ocr-editable-text.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://scan.aixuno.com/zh/guides/ocr-editable-text.html" />
+    <link rel="alternate" hreflang="en" href="https://scan.aixuno.com/guides/ocr-editable-text.html" />
+    <link rel="alternate" hreflang="ko-KR" href="https://scan.aixuno.com/ko/guides/ocr-editable-text.html" />
+    <link rel="alternate" hreflang="x-default" href="https://scan.aixuno.com/guides/ocr-editable-text.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aixuno Scan" />
+    <meta property="og:title" content="OCR로 스캔본을 편집 가능한 텍스트로 바꾸는 방법" />
+    <meta property="og:description" content="스캔본은 이미지일 뿐——텍스트를 선택하거나 검색할 수 없습니다. OCR이 스캔본을 편집 가능한 텍스트로 바꾸고 TXT·Markdown으로 저장하는 방법, 전부 브라우저에서 로컬 처리." />
+    <meta property="og:url" content="https://scan.aixuno.com/ko/guides/ocr-editable-text.html" />
+    <meta property="og:image" content="https://scan.aixuno.com/og-image.png" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232563eb'/%3E%3Cpath fill='%23fff' d='M17 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 12H7l2.5-3 2 2.5 2.5-3 3.5 3.5Zm-6.4-4.8a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="preconnect" href="https://hm.baidu.com">
+    <link rel="dns-prefetch" href="https://hm.baidu.com">
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to Convert a Scan into Editable Text with OCR","description":"A scan is just an image. Learn how OCR turns a scan into editable text, how to improve accuracy, and how to export TXT or Markdown locally in the browser.","url":"https://scan.aixuno.com/ko/guides/ocr-editable-text.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://scan.aixuno.com/guides/ocr-editable-text.html"},"inLanguage":"ko-KR","datePublished":"2026-11-23","dateModified":"2026-11-23","author":{"@type":"Organization","name":"Aixuno Scan","url":"https://scan.aixuno.com/"},"publisher":{"@type":"Organization","name":"Aixuno Scan","url":"https://scan.aixuno.com/"},"image":"https://scan.aixuno.com/og-image.png"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why can I not select text in a scanned PDF?","acceptedAnswer":{"@type":"Answer","text":"Most scanned PDFs are image-only: each page is a bitmap with no character data behind it. The text has to be recovered with OCR before it can be selected, copied or searched."}},{"@type":"Question","name":"How accurate is OCR on printed documents?","acceptedAnswer":{"@type":"Answer","text":"On clean scans of printed text, accuracy is usually very high. Handwriting, decorative fonts, stamps and dense tables still require a manual proofread."}},{"@type":"Question","name":"Does OCR upload my document?","acceptedAnswer":{"@type":"Answer","text":"With Aixuno Scan, recognition runs inside your browser. Once the language data is cached, it can work offline, and your scan is never sent to a server."}},{"@type":"Question","name":"What formats can I export the recognised text to?","acceptedAnswer":{"@type":"Answer","text":"You can copy the text directly, or download it as a plain TXT file or a Markdown file that keeps paragraph structure."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://scan.aixuno.com/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://scan.aixuno.com/guides/index.html"},{"@type":"ListItem","position":3,"name":"Convert a scan to editable text","item":"https://scan.aixuno.com/guides/ocr-editable-text.html"}]}]}</script>
+  </head>
+  <body>
+    <div id="site-network"></div>
+    <header class="topbar">
+      <div class="brand">
+        <a href="../index.html">Aixuno</a>
+        <span class="brand-sep">/</span>
+        <span class="brand-current">Scan</span>
+      </div>
+      <nav class="topnav">
+        <a href="../index.html" data-i18n="nav_scan">Scan</a>
+        <a href="../index.html#how-it-works" data-i18n="nav_how">How it works</a>
+        <a href="./index.html" data-i18n="nav_guides">Guides</a>
+        <a href="../index.html#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+      <div class="topbar-right">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+          <a class="lang-btn" href="../../guides/ocr-editable-text.html" hreflang="en">EN</a>
+          <a class="lang-btn" href="../../zh/guides/ocr-editable-text.html" hreflang="zh-CN">中文</a>
+          <a class="lang-btn active" href="./ocr-editable-text.html" hreflang="ko-KR" aria-current="page">한국어</a>
+        </div>
+      </div>
+    </header>
+        <main id="app">
+      <section class="prose-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">홈</a>
+          <span aria-hidden="true">›</span>
+          <a href="./index.html">가이드</a>
+          <span aria-hidden="true">›</span>
+          <span>스캔본을 편집 가능한 텍스트로</span>
+        </nav>
+        <article>
+          <h1>OCR로 스캔본을 편집 가능한 텍스트로 바꾸는 방법</h1>
+          <p class="updated">2026년 11월 업데이트 · 읽는 데 약 6분</p>
+          <p class="lead">
+            스캔본은 그림이지 텍스트가 아닙니다. 편집 가능한 텍스트로 바꾸려면 OCR — 광학 문자 인식 — 이 필요합니다. 그 단계 전까지는 모든 글자가 픽셀일 뿐입니다: 선택할 수도, 복사할 수도, 검색할 수도 없습니다. 이 가이드는 OCR이 실제로 하는 일, 가장 좋은 결과를 내는 작업 흐름, 정확도를 실제로 높이는 디테일, 그리고 문서를 어디에도 업로드하지 않고 브라우저 안에서 모두 처리하는 방법을 설명합니다.
+          </p>
+
+          <h2>스캔본의 글자를 선택할 수 없는 이유</h2>
+          <p>
+            카메라나 스캐너가 만든 PDF는 보통 이미지뿐인 PDF입니다: 한 페이지 = 비트맵 한 장. 단어는 보이지만 파일에는 글자 데이터가 전혀 없습니다. 그 말은:
+          </p>
+          <ul>
+            <li>텍스트 위로 드래그해도 아무것도 선택되지 않고, 복사하면 클립보드가 비어 있습니다.</li>
+            <li>PDF 리더에서 키워드를 검색해도 결과가 0건입니다.</li>
+            <li>날짜나 금액을 고치려면 레이아웃을 처음부터 다시 만들어야 합니다.</li>
+            <li>문장을 인용하려면 직접 다시 타이핑해야 합니다.</li>
+          </ul>
+          <p>
+            OCR은 이 픽셀을 다시 글자로 읽어냅니다. 텍스트 줄과 글자 형태를 찾고, 언어 모델과 대조해 줄바꿈과 간격이 살아있는 텍스트를 출력합니다. 인쇄물에 대해서는 이 단계가 놀랄 만큼 믿을 만합니다.
+          </p>
+
+          <h2>작업 흐름</h2>
+          <ol>
+            <li>
+              <strong>깨끗한 스캔본으로 시작.</strong> 인식 품질의 약 70%는 입력 이미지에서 결정됩니다. 그림자와 기울임을 피하고, 모서리를 프레임에 맞추고, 내보내기 전 흑백이나 회색조 필터로 배경을 평평하게 하세요.
+            </li>
+            <li>
+              <strong>맞는 언어 고르기.</strong> 한국어 문서에는 한국어+영어 모델을, 중국어 문서에는 중국어+영어 통합 모델을, 영어 계약서에는 영어 전용을 고르세요. 언어 선택이 틀리면 특히 숫자와 문장 부호에서 정확도가 눈에 띄게 떨어집니다.
+            </li>
+            <li>
+              <strong>페이지별로 인식.</strong> 페이지를 개별 실행하면 어느 장이 흐렸는지 바로 드러나 전체를 다시 할 필요가 없습니다.
+            </li>
+            <li>
+              <strong>중요한 필드는 검수.</strong> 숫자, 금액, 날짜, 이름, 참조번호를 확인하세요. OCR이 흔히 틀리는 곳이자, 실수가 비싼 곳이 바로 그곳입니다.
+            </li>
+            <li>
+              <strong>텍스트 파일로 내보내기.</strong> 깔끔한 텍스트는 TXT로, 문단 구조를 살려서 문서·노트·저장소에 붙여넣을 계획이라면 Markdown으로 저장하세요.
+            </li>
+          </ol>
+
+          <h2>정확도를 높이는 다섯 가지 디테일</h2>
+          <h3>1. 페이지로 프레임 채우기</h3>
+          <p>
+            사진에서 종이가 클수록 글자 하나가 받는 픽셀이 많아지고 인식이 안정됩니다. 책상과 손가락을 잘라내는 것이, 같은 나쁜 구도로 해상도만 높여 찍는 것보다 낫습니다.
+          </p>
+          <h3>2. 대비를 더하고 그림자를 없애기</h3>
+          <p>
+            그림자는 획을 회색 얼룩으로 뭉갭니다. 흑백 필터는 종이를 순백, 잉크를 순흑으로 밀어붙이는데, 인쇄 텍스트에 가장 친숙한 전처리입니다.
+          </p>
+          <h3>3. 페이지를 바르게 세우기</h3>
+          <p>
+            10도 이상 기운 페이지는 줄 분할을 헷갈려 합니다. 먼저 원근을 보정해 텍스트 줄이 수평으로 돌린 뒤 인식하세요.
+          </p>
+          <h3>4. 다단은 따로 처리</h3>
+          <p>
+            여러 단의 신문·잡지는 단 사이 공간에서 줄이 이어져버리는 경우가 많습니다. 각 단을 잘라 하나씩 인식하거나, 나중에 텍스트 순서를 다시 배열하세요.
+          </p>
+          <h3>5. 표와 손글씨는 기대를 낮추기</h3>
+          <p>
+            셀 테두리, 필기체, 장식 제목은 정확도를 눈에 띄게 떨어뜨립니다. 그 결과는 초안으로 취급하고 사용 전에 손으로 확인하세요.
+          </p>
+
+          <h2>브라우저에서 로컬로 OCR 돌리기</h2>
+          <p>
+            Aixuno Scan은 브라우저 안에서 OCR을 수행합니다. 페이지를 스캔한 뒤 인식 버튼을 누르고 한국어+영어, 중국어+영어 또는 영어를 고르면, 몇 초 뒤 패널에 텍스트가 나타납니다 — 바로 복사하거나 TXT·Markdown으로 내려받을 수 있습니다. 언어 데이터는 한 번만 내려와 캐싱되어 이후 세션은 오프라인에서도 동작하고, 스캔본 자체는 절대 기기를 벗어나지 않습니다. 긴 문서도 인식 비용은 파일 크기가 아니라 페이지 수에 비례해, 백 장을 한 장씩 처리해도 예측 가능하고 어느 페이지가 어떤 텍스트를 냈는지 항상 알 수 있습니다.
+          </p>
+          <div class="guide-cta">
+            <p><strong>해보기:</strong> 글자가 있는 페이지를 스캔하고 인식을 돌려 얼마나 나오는지 확인하세요.</p>
+            <a class="btn btn-primary" href="../index.html#tool">스캔하고 텍스트 인식하기</a>
+          </div>
+
+          <section class="guide-faq">
+            <h2>자주 묻는 질문</h2>
+            <h3>스캔한 PDF에서 텍스트가 선택되지 않는 이유는요?</h3>
+            <p>대부분의 스캔 PDF는 이미지만 있습니다: 각 페이지는 글자 데이터 없는 비트맵입니다. 선택·복사·검색이 되려면 OCR으로 텍스트를 복구해야 합니다.</p>
+            <h3>인쇄물에 대한 OCR 정확도는 어느 정도인가요?</h3>
+            <p>깨끗한 인쇄 텍스트 스캔본에서는 정확도가 보통 매우 높습니다. 손글씨, 장식 글꼴, 도장, 복잡한 표는 여전히 수동 검수가 필요합니다.</p>
+            <h3>OCR이 문서를 업로드하나요?</h3>
+            <p>Aixuno Scan은 인식을 브라우저 안에서 실행합니다. 언어 데이터가 캐싱되면 오프라인에서도 동작하고, 스캔본은 절대 서버로 전송되지 않습니다.</p>
+            <h3>인식된 텍스트를 어떤 형식으로 내보낼 수 있나요?</h3>
+            <p>텍스트를 바로 복사하거나, 문단 구조를 유지한 일반 TXT 또는 Markdown 파일로 내려받을 수 있습니다.</p>
+          </section>
+
+          <section class="related">
+            <h2>이어서 읽기</h2>
+            <ul>
+              <li><a href="./paper-to-pdf-scan.html">휴대폰으로 종이 문서를 PDF로 스캔하는 방법</a></li>
+              <li><a href="./remove-shadow-clear.html">그림자를 없애고 스캔본을 선명하게 만들기</a></li>
+              <li><a href="./scan-id-card.html">신분증을 올바르게 스캔하는 방법</a></li>
+            </ul>
+          </section>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p class="footer-brand">Aixuno <span class="grad">Scan</span></p>
+      <p class="footer-tag" data-i18n="footer_tag">Scan, enhance, and OCR documents — locally in your browser.</p>
+      <div id="footer-sites"></div>
+      <div id="footer-pages"></div>
+      <p class="footer-note" data-i18n="footer_note">100% local processing · no accounts · no uploads</p>
+    </footer>
+    <script type="module">
+      import { applyStaticTexts } from '/src/app/i18n.js';
+      import { renderSiteNetwork, renderFooterNav } from '/src/app/network.js';
+      renderSiteNetwork('scan');
+      renderFooterNav('scan', '../');
+      applyStaticTexts();
+    </script>
+  </body>
+</html>

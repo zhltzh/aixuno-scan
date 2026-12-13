@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+﻿name: Deploy to GitHub Pages
 
 on:
   push:
@@ -54,3 +54,23 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  notify-indexnow:
+    name: Notify IndexNow
+    runs-on: ubuntu-latest
+    needs: deploy
+    if: success()
+    steps:
+      - name: Submit URLs to IndexNow
+        run: |
+          sleep 15
+          URLS=$(curl -sfL "https://scan.aixuno.com/sitemap.xml" | grep -oE '<loc>[^<]+' | sed 's/<loc>//' | head -2000)
+          if [ -n "${URLS}" ]; then
+            JSON=$(printf '%s\n' "${URLS}" | jq -R . | jq -sc .)
+            curl -s -X POST "https://api.indexnow.org/IndexNow" \
+              -H "Content-Type: application/json; charset=utf-8" \
+              -d "{\"host\":\"scan.aixuno.com\",\"key\":\"3b1cead5e362008c647f35b212814f68\",\"urlList\":${JSON}}" || true
+          else
+            echo "sitemap empty, ping homepage only"
+            curl -s "https://api.indexnow.org/indexnow?url=https://scan.aixuno.com/&key=3b1cead5e362008c647f35b212814f68" || true
+          fi

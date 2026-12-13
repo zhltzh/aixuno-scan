@@ -1,22 +1,22 @@
+/* AIXUNO shared design tokens (light/dark). Keep this import FIRST so site
+   variables below can override during migration; when this site finishes
+   token migration, the overrides are removed and tokens govern directly. */
+@import url("./vendor/aixuno-ui.css");
+@import url("./vendor/aixuno-ui-auto-dark.css");
+
+/* Site tokens now alias the shared AIXUNO design system (vendor css above).
+   Same-named variables (--ink/--accent/--danger...) are NOT redefined here:
+   the vendor definitions govern and switch with light/dark. */
 :root {
-  --bg: #ffffff;
-  --bg-soft: #f6f8fb;
-  --hero-bg: #070b16;
-  --card: #ffffff;
-  --ink: #101522;
-  --ink-soft: #5b6472;
-  --line: #e6eaf1;
-  --accent: #2f6bff;
-  --accent-2: #8b5cf6;
-  --accent-ink: #ffffff;
-  --accent-soft: #eef3ff;
-  --danger: #b42318;
-  --danger-soft: #fef3f2;
-  --radius: 16px;
-  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
-  --shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 8px 24px rgba(16, 24, 40, 0.08);
-  --shadow-lg: 0 24px 64px rgba(10, 15, 30, 0.18);
-  --grad: linear-gradient(135deg, #2f6bff 0%, #8b5cf6 100%);
+  --bg: var(--paper);
+  --bg-soft: var(--surface);
+  --card: var(--surface-raised);
+  --hero-bg: #070b16; /* dark hero scene works on both themes */
+  --radius: 12px;
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow-hover);
+  --shadow-lg: var(--shadow-overlay);
+  --grad: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
 }
 
 * {
@@ -57,7 +57,7 @@ body {
 
 .site-network {
   border-bottom: 1px solid var(--line);
-  background: #fff;
+  background: var(--paper);
 }
 
 .site-network__inner {
@@ -106,7 +106,7 @@ body {
 }
 
 .site-network .is-current {
-  color: #fff;
+  color: var(--paper);
   background: var(--ink);
 }
 
@@ -117,22 +117,15 @@ body {
   min-width: 26px;
   padding: 0 4px;
   border-radius: 5px;
-  color: #fff;
+  color: var(--paper);
   font-size: 10px;
   font-weight: 800;
   line-height: 1;
   letter-spacing: 0.02em;
 }
 
-.site-net__mark--amber { background: linear-gradient(135deg, #fbbf24, #f97316); }
-.site-net__mark--fuchsia { background: linear-gradient(135deg, #d946ef, #ec4899); }
-.site-net__mark--sky { background: linear-gradient(135deg, #0ea5e9, #10b981); }
-.site-net__mark--rose { background: linear-gradient(135deg, #f43f5e, #ef4444); }
-.site-net__mark--violet { background: linear-gradient(135deg, #8b5cf6, #6366f1); }
-.site-net__mark--blue { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
-.site-net__mark--pink { background: linear-gradient(135deg, #ec4899, #f43f5e); }
-.site-net__mark--indigo { background: linear-gradient(135deg, #6366f1, #4f46e5); }
-.site-net__mark--cyan { background: linear-gradient(135deg, #06b6d4, #2563eb); }
+/* 跨站导航徽章：统一中性色（AIXUNO 规范） */
+.site-net__mark--amber, .site-net__mark--fuchsia, .site-net__mark--sky, .site-net__mark--rose, .site-net__mark--violet, .site-net__mark--blue, .site-net__mark--indigo, .site-net__mark--cyan, .site-net__mark--pink { background: var(--ink); }
 
 .site-network .is-current .site-net__mark {
   box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
@@ -156,10 +149,10 @@ body {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.82);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(230, 234, 241, 0.9);
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 90%, transparent);
   display: flex;
   align-items: center;
   gap: 12px;
@@ -228,7 +221,7 @@ body {
   font-weight: 600;
   color: #067647;
   background: #ecfdf3;
-  border: 1px solid #abefc6;
+  border: 1px solid var(--success-soft);
   border-radius: 999px;
   padding: 4px 12px;
   white-space: nowrap;
@@ -264,7 +257,7 @@ body {
 
 .lang-btn.active {
   background: var(--grad);
-  color: #fff;
+  color: var(--accent-contrast);
 }
 
 /* ---------- Hero（深色 + 演示卡） ---------- */
@@ -272,7 +265,7 @@ body {
 .hero-band {
   position: relative;
   background:
-    radial-gradient(1200px 500px at 15% -10%, rgba(47, 107, 255, 0.28), transparent 60%),
+    radial-gradient(1200px 500px at 15% -10%, color-mix(in srgb, var(--accent) 28%, transparent), transparent 60%),
     radial-gradient(900px 480px at 90% 0%, rgba(139, 92, 246, 0.22), transparent 55%),
     linear-gradient(180deg, #070b16 0%, #0b1122 100%);
   color: #eef2ff;
@@ -311,7 +304,7 @@ body {
   font-weight: 600;
   color: #b8c7ff;
   background: rgba(47, 107, 255, 0.14);
-  border: 1px solid rgba(47, 107, 255, 0.35);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
   border-radius: 999px;
   padding: 5px 14px;
   margin-bottom: 18px;
@@ -322,12 +315,12 @@ body {
   height: 7px;
   border-radius: 50%;
   background: #4ade80;
-  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.18);
+  box-shadow: 0 0 0 4px var(--success-soft);
   animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
-  0%, 100% { box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.18); }
+  0%, 100% { box-shadow: 0 0 0 4px var(--success-soft); }
   50% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0.05); }
 }
 
@@ -340,7 +333,7 @@ body {
 }
 
 .hero h1 .grad {
-  background: linear-gradient(120deg, #7aa7ff 0%, #c9a8ff 100%);
+  background: linear-gradient(120deg, #7aa7ff 0%, var(--accent-strong) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -348,7 +341,7 @@ body {
 
 .hero .sub {
   font-size: clamp(15px, 1.6vw, 18px);
-  color: #a9b4d0;
+  color: var(--muted);
   margin: 0 0 22px;
   max-width: 46ch;
 }
@@ -365,7 +358,7 @@ body {
 .hero-badges li {
   font-size: 12.5px;
   font-weight: 650;
-  color: #cdd8f5;
+  color: var(--border);
   background: rgba(255, 255, 255, 0.07);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 999px;
@@ -493,9 +486,9 @@ body {
   background: linear-gradient(
     180deg,
     rgba(47, 107, 255, 0) 0%,
-    rgba(47, 107, 255, 0.16) 45%,
+    color-mix(in srgb, var(--accent) 16%, transparent) 45%,
     rgba(122, 167, 255, 0.85) 50%,
-    rgba(47, 107, 255, 0.16) 55%,
+    color-mix(in srgb, var(--accent) 16%, transparent) 55%,
     rgba(47, 107, 255, 0) 100%
   );
   filter: drop-shadow(0 0 18px rgba(90, 140, 255, 0.65));
@@ -550,7 +543,7 @@ body {
   text-align: center;
   font-size: 12px;
   font-weight: 650;
-  color: #cdd8f5;
+  color: var(--border);
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 10px;
@@ -652,7 +645,7 @@ body {
 /* ---------- 工具区（浅色卡） ---------- */
 
 .tool-wrap {
-  background: linear-gradient(180deg, #f7f9fd 0%, #ffffff 100%);
+  background: var(--surface);
   border-bottom: 1px solid var(--line);
 }
 
@@ -695,7 +688,7 @@ body {
 .dropzone {
   border: 2px dashed #c4cdde;
   border-radius: 14px;
-  background: #fbfcfe;
+  background: var(--surface);
   cursor: pointer;
   transition: border-color 0.15s, background 0.15s, transform 0.15s;
   outline: none;
@@ -707,7 +700,7 @@ body {
 
 @keyframes dropzone-pulse {
   0%, 100% { box-shadow: 0 0 0 0 rgba(47, 107, 255, 0); }
-  50% { box-shadow: 0 0 0 6px rgba(47, 107, 255, 0.35); }
+  50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 35%, transparent); }
 }
 
 .dropzone:hover,
@@ -758,7 +751,7 @@ body {
 .btn-primary {
   background: var(--grad);
   color: var(--accent-ink);
-  box-shadow: 0 8px 22px rgba(47, 107, 255, 0.28);
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--accent) 28%, transparent);
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -769,7 +762,7 @@ body {
 .btn-secondary {
   background: var(--card);
   color: var(--accent);
-  border-color: #c4d2ff;
+  border-color: var(--border);
 }
 
 .btn-secondary:hover:not(:disabled) {
@@ -872,7 +865,7 @@ body {
 
 .scene:hover {
   transform: translateY(-3px);
-  border-color: #c4d2ff;
+  border-color: var(--border);
 }
 
 .scene-icon {
@@ -979,7 +972,7 @@ body {
   font-size: clamp(30px, 4vw, 42px);
   font-weight: 800;
   letter-spacing: -0.02em;
-  background: linear-gradient(120deg, #8fb2ff, #c9a8ff);
+  background: linear-gradient(120deg, #8fb2ff, var(--accent-strong));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -987,7 +980,7 @@ body {
 
 .stat span {
   font-size: 13.5px;
-  color: #a9b4d0;
+  color: var(--muted);
 }
 
 /* ---------- 对比表 ---------- */
@@ -1016,7 +1009,7 @@ body {
 }
 
 .compare thead th {
-  background: #f7f9fd;
+  background: var(--surface);
   font-size: 14.5px;
 }
 
@@ -1043,7 +1036,7 @@ body {
 
 .compare thead .col-us {
   background: var(--grad);
-  color: #fff;
+  color: var(--accent-contrast);
   font-size: 15px;
 }
 
@@ -1062,7 +1055,7 @@ body {
   background:
     radial-gradient(700px 300px at 10% 0%, rgba(18, 160, 106, 0.14), transparent 55%),
     linear-gradient(180deg, #f2fbf6 0%, #f7fdf9 100%);
-  border: 1px solid #abefc6;
+  border: 1px solid var(--success-soft);
 }
 
 .privacy-section h2 {
@@ -1071,7 +1064,7 @@ body {
 
 .privacy-sub {
   text-align: center;
-  color: #0f6847;
+  color: var(--success);
   font-size: 15.5px;
   max-width: 640px;
   margin: 0 auto;
@@ -1088,7 +1081,7 @@ body {
 }
 
 .privacy-list li {
-  color: #0f6847;
+  color: var(--success);
   font-size: 14px;
   display: flex;
   gap: 8px;
@@ -1118,7 +1111,7 @@ body {
 }
 
 .faq-item[open] {
-  border-color: #c4d2ff;
+  border-color: var(--border);
   box-shadow: var(--shadow-sm);
 }
 
@@ -1262,7 +1255,7 @@ body {
   width: 100%;
   height: 200px;
   object-fit: contain;
-  background: #f0f2f5;
+  background: var(--surface);
   cursor: pointer;
 }
 
@@ -1362,7 +1355,7 @@ body {
 .ocr-conf {
   font-size: 12.5px;
   color: var(--ink-soft);
-  background: #f0f2f5;
+  background: var(--surface);
   border-radius: 999px;
   padding: 2px 10px;
 }
@@ -1544,7 +1537,7 @@ body {
 .chip input:checked + span {
   background: var(--grad);
   border-color: transparent;
-  color: #fff;
+  color: var(--accent-contrast);
 }
 
 .ratio-bar {
@@ -1652,7 +1645,7 @@ body {
 
 .site-footer {
   border-top: 1px solid var(--line);
-  background: #fbfcfe;
+  background: var(--surface);
   padding: 40px 20px 32px;
   text-align: center;
   color: var(--ink-soft);
@@ -1733,7 +1726,7 @@ body {
 
 .prose-page p,
 .prose-page li {
-  color: #374151;
+  color: var(--ink-soft);
   font-size: 15px;
 }
 
@@ -1776,7 +1769,7 @@ body {
 }
 
 .prose-page ol li {
-  color: #374151;
+  color: var(--ink-soft);
   font-size: 15px;
   margin: 6px 0;
 }
@@ -1798,7 +1791,7 @@ body {
   border: 1px solid var(--line);
   padding: 8px 10px;
   text-align: left;
-  color: #374151;
+  color: var(--ink-soft);
 }
 
 .prose-page th {
@@ -1870,7 +1863,7 @@ body {
   padding: 20px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: #fff;
+  background: var(--surface-raised);
   text-decoration: none;
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -2000,4 +1993,27 @@ body {
     padding: 10px 10px;
     font-size: 13px;
   }
+}
+
+/* 한국어 타이포그래피: 한국어 시스템 폰트 + 어절 단위 줄바꿈(keep-all) */
+html[lang="ko"] body {
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Nanum Gothic", Inter, system-ui, sans-serif;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.7;
+}
+
+/* 日本語タイポグラフィ: 日本語システムフォント（ヒラギノ・游ゴシック・メイリオ）
+   中国語字形 (PingFang SC / Microsoft YaHei) で漢字が描画されるのを防ぐ */
+html[lang="ja"] body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+  overflow-wrap: break-word;
+  line-height: 1.75;
+}
+html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3 {
+  word-break: keep-all;
+  line-height: 1.45;
+}
+html[lang="ko"] .prose-page p, html[lang="ko"] .prose-page li, html[lang="ko"] p.lead {
+  line-height: 1.8;
 }

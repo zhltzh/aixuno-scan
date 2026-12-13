@@ -59,7 +59,7 @@ function refreshOcrLangOptions() {
   for (const lang of OCR_LANGUAGES) {
     const option = document.createElement('option');
     option.value = lang.id;
-    option.textContent = t(lang.id === 'eng' ? 'ocr_lang_eng' : 'ocr_lang_zh');
+    option.textContent = t(lang.labelKey || (lang.id === 'eng' ? 'ocr_lang_eng' : 'ocr_lang_zh'));
     dom.ocrLang.appendChild(option);
   }
   if (saved) dom.ocrLang.value = saved;

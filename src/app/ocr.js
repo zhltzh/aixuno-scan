@@ -3,8 +3,10 @@ import { renderPage } from './render.js';
 import { imageDataToCanvas } from './util.js';
 
 export const OCR_LANGUAGES = [
-  { id: 'eng', label: 'English' },
-  { id: 'chi_sim+eng', label: '中文 + English' },
+  { id: 'eng', label: 'English', labelKey: 'ocr_lang_eng' },
+  { id: 'kor+eng', label: '한국어 + English', labelKey: 'ocr_lang_kor' },
+  { id: 'chi_sim+eng', label: '中文 + English', labelKey: 'ocr_lang_zh' },
+  { id: 'jpn+eng', label: '日本語 + English', labelKey: 'ocr_lang_jpn' },
 ];
 
 const OCR_MAX_SIDE = 1400;
