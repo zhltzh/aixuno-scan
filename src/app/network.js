@@ -1,11 +1,11 @@
 export const NETWORK_SITES = [
-  { id: 'markdown', href: 'https://aixuno.com/', mark: 'MD', tone: 'amber', key: 'net_md' },
+  { id: 'markdown', href: 'https://md.aixuno.com/', mark: 'MD', tone: 'amber', key: 'net_md' },
   { id: 'image', href: 'https://image.aixuno.com/', mark: 'IMG', tone: 'fuchsia', key: 'net_img' },
   { id: 'compress', href: 'https://compress.aixuno.com/', mark: 'ZIP', tone: 'sky', key: 'net_zip' },
   { id: 'pdf', href: 'https://pdf.aixuno.com/', mark: 'PDF', tone: 'rose', key: 'net_pdf' },
   { id: 'bg', href: 'https://bg.aixuno.com/', mark: 'BG', tone: 'violet', key: 'net_bg' },
   { id: 'scan', href: 'https://scan.aixuno.com/', mark: 'DOC', tone: 'blue', key: 'net_scan' },
-  { id: 'idphoto', href: 'https://idphoto.aixuno.com/', mark: 'ID', tone: 'pink', key: 'net_idphoto' },
+  { id: 'idphoto', href: 'https://aixuno.com/', mark: 'ID', tone: 'pink', key: 'net_idphoto' },
   { id: 'restore', href: 'https://restore.aixuno.com/', mark: 'FIX', tone: 'indigo', key: 'net_restore' },
   { id: 'watermark', href: 'https://watermark.aixuno.com/', mark: 'WM', tone: 'cyan', key: 'net_watermark' },
   { id: 'devtools', href: 'https://devtools.aixuno.com/', mark: 'DT', tone: 'teal', key: 'net_devtools' },

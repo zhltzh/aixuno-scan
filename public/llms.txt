@@ -58,14 +58,14 @@
 - 多页文档扫描成一个 PDF: https://scan.aixuno.com/zh/guides/multi-page-pdf.html
 
 ## Aixuno tool ecosystem
-- Markdown converter: https://aixuno.com/
+- Markdown converter: https://md.aixuno.com/
 - Image tools: https://image.aixuno.com/
 - File compression: https://compress.aixuno.com/
 - PDF tools: https://pdf.aixuno.com/
 - AI background removal: https://bg.aixuno.com/
 - Old photo restoration: https://restore.aixuno.com/
 - Video watermark removal: https://watermark.aixuno.com/
-- ID photo maker: https://idphoto.aixuno.com/
+- ID photo maker: https://aixuno.com/
 - Developer utilities: https://devtools.aixuno.com/
 
 ## Sitemap
