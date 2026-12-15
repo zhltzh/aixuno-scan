@@ -3,7 +3,7 @@
 > Free local-first document scanner: turn phone photos into crisp PDFs with edge detection, enhancement filters and on-device OCR. Documents are processed in the browser and are never uploaded to an Aixuno server.
 > Full text of every public page on https://scan.aixuno.com, generated for language models.
 > The condensed index is at https://scan.aixuno.com/llms.txt.
-> Generated 2026-12-15. 82 pages (English, Chinese zh/, Japanese ja/ and Korean ko/ editions).
+> Generated 2026-12-15. 98 pages (English, Chinese zh/, Japanese ja/ and Korean ko/ editions).
 
 ## Contents
 
@@ -11,7 +11,23 @@
 - [https://scan.aixuno.com/baidu_verify_codeva-vi7uthga3h.html](https://scan.aixuno.com/baidu_verify_codeva-vi7uthga3h.html)
 - [Changelog | Aixuno Scan](https://scan.aixuno.com/changelog.html)
 - [Contact Us | Aixuno Scan](https://scan.aixuno.com/contact.html)
+- [Über uns | Aixuno Scan](https://scan.aixuno.com/de/about.html)
+- [Änderungsprotokoll | Aixuno Scan](https://scan.aixuno.com/de/changelog.html)
+- [Kontakt | Aixuno Scan](https://scan.aixuno.com/de/contact.html)
+- [Haftungsausschluss | Aixuno Scan](https://scan.aixuno.com/de/disclaimer.html)
+- [Anleitungen zum Scannen — Handy-Scan, OCR, Schatten, mehrseitiges PDF](https://scan.aixuno.com/de/guides/)
+- [Kostenloser Online-Dokumentenscanner — lokal, ohne Upload | Aixuno Scan](https://scan.aixuno.com/de/)
+- [Datenschutzerklärung | Aixuno Scan](https://scan.aixuno.com/de/privacy.html)
+- [Nutzungsbedingungen | Aixuno Scan](https://scan.aixuno.com/de/terms.html)
 - [Disclaimer | Aixuno Scan](https://scan.aixuno.com/disclaimer.html)
+- [À propos | Aixuno Scan](https://scan.aixuno.com/fr/about.html)
+- [Journal des modifications | Aixuno Scan](https://scan.aixuno.com/fr/changelog.html)
+- [Nous contacter | Aixuno Scan](https://scan.aixuno.com/fr/contact.html)
+- [Avertissement | Aixuno Scan](https://scan.aixuno.com/fr/disclaimer.html)
+- [Guides de numérisation — scan téléphone, OCR, ombres, PDF multipage](https://scan.aixuno.com/fr/guides/)
+- [Scanner de documents en ligne gratuit — local, sans envoi | Aixuno Scan](https://scan.aixuno.com/fr/)
+- [Politique de confidentialité | Aixuno Scan](https://scan.aixuno.com/fr/privacy.html)
+- [Conditions d’utilisation | Aixuno Scan](https://scan.aixuno.com/fr/terms.html)
 - [Document Scanning Guides - Phone Scan, OCR, Shadows, Multi-page PDF](https://scan.aixuno.com/guides/)
 - [How to Scan Multiple Pages into One PDF](https://scan.aixuno.com/guides/multi-page-pdf.html)
 - [How to Convert a Scan into Editable Text with OCR](https://scan.aixuno.com/guides/ocr-editable-text.html)
@@ -150,6 +166,331 @@ Found a bug or have a feature idea? Tell us which browser and device you used, a
 
 ---
 
+## Über uns | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/about.html
+Summary: Über Aixuno Scan — ein kostenloser, lokal arbeitender Dokumentenscanner, der vollständig im Browser läuft. Teil des Aixuno-Ökosystems.
+
+Über Aixuno Scan
+Zuletzt aktualisiert: November 2026
+Aixuno Scan ist ein kostenloser Online-Dokumentenscanner, der vollständig in Ihrem Browser läuft. Er verwandelt Handyfotos in knackige, professionelle Scans — automatische Kantenerkennung, Perspektivkorrektur, Verbesserungsfilter und OCR auf dem Gerät — und Ihre Dateien werden nie auf einen Server hochgeladen.
+Warum lokal zuerst
+Gescannte Dokumente sind oft die sensibelsten Dateien: Verträge, Ausweise, Krankenakten, Vorlesungsnotizen. Unserer Ansicht nach sollte ein Scanner diese niemals verlangen. Deshalb geschieht jeder Schritt — Erkennung, Filter, OCR und PDF-Erstellung — auf Ihrem Gerät.
+Das Aixuno-Ökosystem
+Aixuno Scan ist Teil der Aixuno-Werkzeugfamilie: Markdown-Konverter, Pixkit-Bildwerkzeuge, Dateikomprimierung, PDF-Utilities, KI-Freisteller, Restaurierung alter Fotos und Wasserzeichen-Entfernung. Jedes Tool ist kostenlos, ohne Konto, und verarbeitet Ihre Dateien lokal, wann immer die Aufgabe es erlaubt.
+
+---
+
+## Änderungsprotokoll | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/changelog.html
+Summary: Neuigkeiten bei Aixuno Scan — Versionshinweise und Updates.
+
+Änderungsprotokoll
+Letztes Update: November 2026
+November 2026
+Die Aixuno-übergreifende Navigationsleiste wurde hinzugefügt — von jeder Seite zu jedem Tool des Ökosystems.
+Französische/deutsche Oberfläche und koreanische OCR-Unterstützung hinzugefügt.
+Seiten „Über uns“, „Kontakt“, „Datenschutz“, „Nutzungsbedingungen“, „Haftungsausschluss“ und „Änderungsprotokoll“ hinzugefügt.
+Der entfernte „AI Tools“-Eintrag wurde gestrichen und alle Ökosystem-Links aktualisiert.
+Erstveröffentlichung
+Automatische Kantenerkennung mit manueller Ecken-Feinjustage.
+Fünf Verbesserungsfilter, darunter Magische Farbe und S&W.
+OCR auf dem Gerät für Englisch und vereinfachtes Chinesisch.
+Mehrseitiger PDF-, PNG- und ZIP-Export — alles lokal verarbeitet.
+Kameraaufnahme und vollständige mobile Unterstützung.
+
+---
+
+## Kontakt | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/contact.html
+Summary: Schreiben Sie dem Aixuno Scan Team: Fragen, Feedback oder Kooperationsideen.
+
+Kontakt
+Zuletzt aktualisiert: November 2026
+Wir lesen jede Nachricht und antworten meist innerhalb weniger Tage.
+E-Mail
+hello@aixuno.com
+Feedback
+Fehler gefunden oder Feature-Idee? Nennen Sie uns Browser und Gerät und hängen Sie nach Möglichkeit einen Beispiel-Scan an — bitte keine privaten oder sensiblen Dokumente senden.
+
+---
+
+## Haftungsausschluss | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/disclaimer.html
+Summary: Hinweise zu Aixuno Scan — Scanqualität, OCR-Genauigkeit und rechtliche Dokumente.
+
+Haftungsausschluss
+Zuletzt aktualisiert: November 2026
+Scanqualität
+Automatische Kantenerkennung, Perspektivkorrektur und Verbesserungsfilter sind Algorithmen nach bestem Bemühen. Ergebnisse hängen von Beleuchtung, Kameraqualität und Dokumentzustand ab. Prüfen Sie die Ausgabe immer, bevor Sie sich auf einen Scan verlassen.
+OCR-Genauigkeit
+OCR auf dem Gerät ist ein praktisches Hilfsmittel, aber nicht perfekt. Erkannter Text kann Fehler enthalten, besonders bei Handschrift, kontrastarmen Seiten oder ungewöhnlichen Schriften. Korrekturlesen Sie OCR-Ergebnisse, bevor Sie sie in rechtlichen, finanziellen oder akademischen Kontexten verwenden.
+Keine Rechtsberatung
+Nichts auf dieser Seite stellt Rechtsberatung dar. Wenn Sie Verträge, Ausweisdokumente oder andere rechtsbedeutsame Papiere scannen, ziehen Sie einen qualifizierten Fachmann zu den für Sie geltenden Anforderungen hinzu.
+Externe Links
+Links zu anderen Aixuno-Tools oder Drittanbieter-Seiten dienen der Bequemlichkeit. Wir sind nicht für Inhalt oder Praktiken externer Seiten verantwortlich.
+
+---
+
+## Anleitungen zum Scannen — Handy-Scan, OCR, Schatten, mehrseitiges PDF
+
+URL: https://scan.aixuno.com/de/guides/
+Summary: Praktische Anleitungen von Aixuno Scan: Papier am Handy als PDF scannen, Scans per OCR in Text umwandeln, Ausweise scannen, Schatten entfernen, Seiten zusammenführen.
+
+Anleitungen zum Scannen
+Aktualisiert November 2026 · 5 Anleitungen
+Papier per Handy in einen richtigen Scan zu verwandeln, liegt selten an der App — entscheidend sind Beleuchtung, Ausschnitt, Filterwahl und Dateiorganisation. Jede dieser fünf Anleitungen nimmt ein reales Szenario, geht den Workflow Schritt für Schritt durch und erklärt, was bei Problemen zu tun ist. Lesen Sie eine, öffnen Sie dann den Scanner und probieren Sie es aus; die meisten sind in zehn Minuten sicher.
+Papierdokumente am Handy als PDF scannen
+Der komplette Ablauf von Aufnahme bis Export, plus drei Details, die einen Scan professionell wirken lassen.
+Lesen →
+Einen Scan per OCR in editierbaren Text umwandeln
+Warum reine Bild-PDFs nicht kopierbar sind, und fünf Wege zur besseren OCR-Genauigkeit.
+Lesen →
+Ausweiskarte mit dem Handy scannen
+Glanzreflexe vermeiden, beide Seiten korrekt zusammenführen und Ausweisdokumente sicher teilen.
+Lesen →
+Schatten aus einem Scan entfernen
+Woher Schatten kommen, wie man sie bei der Aufnahme vermeidet und welcher Filter hilft.
+Lesen →
+Mehrere Seiten in ein PDF scannen
+Stapelaufnahme, Korrektur pro Seite, einheitliche Filter und sinnvolle Dateigrößen.
+Lesen →
+
+---
+
+## Kostenloser Online-Dokumentenscanner — lokal, ohne Upload | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/
+Summary: Handyfotos in professionelle Scans verwandeln: Kantenerkennung, Filter, OCR und PDF, 100% lokal, kostenlos, ohne Anmeldung.
+
+Free Online Document Scanner
+that never uploads your files
+Turn phone photos into crisp, professional scans — auto edge detection,
+magic filters, OCR, and PDF/PNG export. 100% local, always free.
+No upload
+No sign-up
+No watermark
+Start scanning
+See how it works
+Works on phone & desktop · nothing to install
+Drop images here or click to browse
+JPG · PNG · WebP · multiple pages supported
+Use camera
+Your images are processed entirely on this device. Nothing is uploaded, ever.
+How it works
+From photo to PDF in three steps
+No learning curve — open the page, drop a photo, and download the result.
+1
+Add your photos
+Drop images, browse your files, or capture with your camera. Multiple pages are supported in one go.
+2
+Adjust & enhance
+Edges are detected automatically — fine-tune the corners, then pick a filter like Magic Color or B&W for a crisp, scanner-like look.
+3
+Export or OCR
+Download a clean multi-page PDF, save pages as PNG or ZIP, or run on-device OCR and export the text.
+Use cases
+What will you scan today?
+From paperwork to lecture notes — if you can photograph it, you can scan it.
+🪪
+IDs & certificates
+Passports, diplomas, licenses — kept on your device, never in the cloud.
+📄
+Contracts & forms
+Sign, scan, and email back without a trip to the office scanner.
+📝
+Lecture notes
+B&W filter makes handwritten pages crisp, then OCR turns them into text.
+🧾
+Receipts & invoices
+Snap receipts for expenses — export a multi-page PDF for bookkeeping.
+🧑‍🏫
+Whiteboards
+Capture meeting notes before they're wiped — perspective is fixed automatically.
+📚
+Books & pages
+Digitize a recipe or a passage — A4 mode keeps every page consistent.
+Features
+Everything a scanner app does — without the upload
+Auto edge detection
+The paper is found automatically — even at an angle, on a cluttered desk, or under uneven light.
+Perspective correction
+Tilted shots are straightened into a flat, top-down view. Choose auto sizing or lock to A4.
+5 enhancement filters
+Magic Color removes shadows, B&W binarizes for maximum legibility — plus grayscale and brighten.
+On-device OCR
+Recognize English and Chinese text locally and export it as .txt or .md — ready for your notes or editor.
+PDF · PNG · ZIP export
+One clean multi-page PDF, single-page PNGs, or a ZIP of all pages — free, with no watermark.
+100% local processing
+Detection, filters, OCR, and PDF creation all run in your browser. Contracts and IDs never leave your device.
+100%local processing
+0bytes uploaded
+5enhancement filters
+∞scans, no page limits
+Compare
+Why not a cloud scanner app?
+Popular scanner apps upload your documents to their servers. Here's the difference.
+Capability
+Aixuno Scan
+Cloud scanner apps
+Office scanner
+Files leave your device
+✕ never
+Uploaded to cloud
+—
+Free, no watermark
+Yes
+Subscription / watermarks
+Hardware + software cost
+OCR runs locally
+Yes, on your device
+Server-side
+Often none
+PDF / PNG / ZIP export
+All included
+PDF only, paid tiers
+Via vendor software
+Works in any browser
+Phone & desktop
+Requires app install
+Requires drivers
+Safe for sensitive documents
+Ideal
+Read their privacy policy
+OK
+Your documents stay on your device
+Unlike cloud scanners, Aixuno Scan has no server to send anything to. Every step —
+from edge detection to OCR — runs locally in your browser tab.
+No accounts, no sign-ups, no tracking of your documents
+Works offline after the first load (OCR models cached by your browser)
+Suitable for contracts, IDs, medical records and other sensitive material
+Aixuno ecosystem
+Eight free tools, one ecosystem
+Scanning is just one of them — every tool is free, account-free, and processes locally whenever possible.
+MDMarkdownTurn AI answers into Word, PDF and clean Markdown.↗
+IMGImage Batch ProcessingBatch convert, resize and optimize images.↗
+ZIPFile CompressShrink images and documents for faster sharing.↗
+PDFPDF ToolsFocused, browser-based PDF utilities.↗
+BGAI CutoutRemove image backgrounds with AI.↗
+DOCDocument ScanPhone photos into crisp scanned PDFs with local OCR.
+IDID Photo MakerCreate standard ID photos with background and size presets.↗
+FIXPhoto RestoreRestore old photos free — local fixes plus AI deep restoration.↗
+WMWatermark RemoverRemove watermarks from videos you own.↗
+DEVDev Utilities40+ browser tools — MD5, hashes, JSON, QR codes and more.→
+FAQ
+Frequently asked questions
+Is Aixuno Scan really free?
+Yes. All features of Aixuno Scan (scan.aixuno.com) — including OCR, PDF and image export — are free, with no watermark and no sign-up.
+Are my documents uploaded to a server?
+No. Aixuno Scan (scan.aixuno.com) runs edge detection, enhancement, OCR, and PDF creation entirely in your browser — you can even disconnect from the internet after the page loads.
+What image formats can I scan?
+JPG, PNG, and WebP from any source — photos from your phone, screenshots, or files. You can also capture pages directly with your device camera.
+What can I export?
+A multi-page PDF, single-page PNG images, a ZIP of all pages, and OCR text as .txt or .md. All exports are watermark-free.
+Which languages does OCR support?
+English and Simplified Chinese (with English mixed in) are available today, with more planned. Recognition runs on your device.
+Does it work on my phone?
+Yes — the layout is fully responsive and camera capture works on mobile browsers (HTTPS required, which any hosted site provides).
+Can I use the scans commercially?
+Yes. Your scans are your documents — export and use them however you like. We claim no rights over anything you process.
+How is this different from CamScanner?
+No cloud upload, no account, no watermark, and no subscription. The trade-off: advanced AI retouching (moiré removal, finger occlusion restoration) is not available — core scanning and OCR are.
+Ready to scan your first document?
+Free · local · no sign-up. It takes about 20 seconds.
+Start scanning now
+Your scan
+OCR language
+Add pages
+Clear all
+Download images
+Download PDF
+Recognized text
+✕
+Copy
+Download .txt
+Download .md
+Cancel
+Done
+Preview
+Auto
+A4
+✕
+Processing…
+
+FAQ:
+Q: Kostenloser Online-Dokumentenscanner | Aixuno Scan
+A: Yes. All features of Aixuno Scan (scan.aixuno.com) — including OCR, PDF and image export — are free, with no watermark and no sign-up.
+
+Q: Are my documents uploaded to a server?
+A: No. Aixuno Scan (scan.aixuno.com) runs edge detection, enhancement, OCR, and PDF creation entirely in your browser — you can even disconnect from the internet after the page loads.
+
+Q: What image formats can I scan?
+A: JPG, PNG, and WebP from any source — photos from your phone, screenshots, or files. You can also capture pages directly with your device camera.
+
+Q: What can I export?
+A: A multi-page PDF, single-page PNG images, a ZIP of all pages, and OCR text as .txt or .md. All exports are watermark-free.
+
+Q: Which languages does OCR support?
+A: English and Simplified Chinese (with English mixed in) are available today, with more planned. Recognition runs on your device.
+
+Q: Does it work on my phone?
+A: Yes — the layout is fully responsive and camera capture works on mobile browsers (HTTPS required, which any hosted site provides).
+
+Q: Can I use the scans commercially?
+A: Yes. Your scans are your documents — export and use them however you like. We claim no rights over anything you process.
+
+Q: How is this different from CamScanner?
+A: No cloud upload, no account, no watermark, and no subscription. The trade-off: advanced AI retouching (moiré removal, finger occlusion restoration) is not available — core scanning and OCR are.
+
+---
+
+## Datenschutzerklärung | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/privacy.html
+Summary: Datenschutz bei Aixuno Scan — Ihre Dokumente werden vollständig auf Ihrem Gerät verarbeitet. Keine Uploads, keine Konten, kein Tracking Ihrer Dateien.
+
+Datenschutzerklärung
+Zuletzt aktualisiert: November 2026
+Ihre Dokumente bleiben auf Ihrem Gerät
+Aixuno Scan hat keinen Server, der Ihre Dateien empfängt. Jeder Schritt — Kantenerkennung, Perspektivkorrektur, Filter, OCR und PDF-Erstellung — läuft lokal in Ihrem Browser-Tab. Ihre Scans verlassen Ihr Gerät nie.
+Was wir speichern
+Ihre Sprachwahl, im localStorage des Browsers. Sie verlässt Ihr Gerät nie.
+OCR-Modelle kann Ihr Browser zwischenspeichern, damit das Tool nach dem ersten Laden offline funktioniert.
+Was wir nicht tun
+Wir laden weder Dokumente noch Scans hoch, speichern oder betrachten sie.
+Wir verlangen weder Konten noch Anmeldungen noch persönliche Daten.
+Wir verfolgen nicht den Inhalt Ihrer Dokumente und erstellen daraus keine Profile.
+Analytik
+Falls aggregierte, anonyme Nutzungsstatistiken aktiviert sind, zählen sie nur Seitenaufrufe — niemals Dokumentinhalte, Dateinamen oder Scan-Bilder.
+Kontakt
+Fragen zu dieser Erklärung? Schreiben Sie an hello@aixuno.com.
+
+---
+
+## Nutzungsbedingungen | Aixuno Scan
+
+URL: https://scan.aixuno.com/de/terms.html
+Summary: Nutzungsbedingungen von Aixuno Scan — kostenloses, lokales Scannen, wie besehen bereitgestellt.
+
+Nutzungsbedingungen
+Zuletzt aktualisiert: November 2026
+1. Der Dienst
+Aixuno Scan ist ein kostenloser Browser-Dokumentenscanner, der „wie besehen“ und ohne jegliche Gewährleistung bereitgestellt wird. Wir können den Dienst jederzeit ganz oder teilweise ändern, aussetzen oder einstellen.
+2. Ihre Inhalte
+Ihre Dokumente werden auf Ihrem Gerät verarbeitet und nie an uns übertragen. Sie behalten sämtliche Rechte an allem, was Sie scannen, exportieren oder mit dem Tool erstellen. Wir erheben kein Eigentum an Ihren Inhalten.
+3. Zulässige Nutzung
+Sie verpflichten sich, Aixuno Scan nicht für Inhalte zu nutzen, zu denen Sie kein Recht haben, und kein geltendes Recht zu verletzen. Automatisierter Missbrauch der Seite oder Versuche, ihre Verfügbarkeit zu stören, sind untersagt.
+4. Haftungsbeschränkung
+Soweit gesetzlich zulässig haftet Aixuno nicht für Schäden, Datenverluste oder Verluste aus der Nutzung oder Unmöglichkeit der Nutzung dieses Dienstes. Bewahren Sie eigene Sicherungen wichtiger Dokumente auf.
+5. Änderungen
+Wir können diese Bedingungen gelegentlich aktualisieren. Die fortgesetzte Nutzung nach Inkrafttreten von Änderungen gilt als Annahme der überarbeiteten Bedingungen.
+
+---
+
 ## Disclaimer | Aixuno Scan
 
 URL: https://scan.aixuno.com/disclaimer.html
@@ -165,6 +506,331 @@ Not legal advice
 Nothing on this site constitutes legal advice. If you scan contracts, identification documents, or other legally significant paperwork, consult a qualified professional about any requirements that apply to you.
 External links
 Links to other Aixuno tools or third-party sites are provided for convenience. We are not responsible for the content or practices of external sites.
+
+---
+
+## À propos | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/about.html
+Summary: À propos d’Aixuno Scan — un scanner de documents gratuit et local-first qui tourne entièrement dans votre navigateur. Membre de l’écosystème Aixuno.
+
+À propos d’Aixuno Scan
+Dernière mise à jour : novembre 2026
+Aixuno Scan est un scanner de documents en ligne gratuit qui tourne entièrement dans votre navigateur. Il transforme les photos de téléphone en scans nets et professionnels — détection automatique des bords, correction de perspective, filtres d’amélioration et OCR sur l’appareil — sans jamais envoyer vos fichiers à un serveur.
+Pourquoi local-first
+Les documents scannés sont souvent les fichiers les plus sensibles : contrats, pièces d’identité, dossiers médicaux, notes de cours. Nous pensons qu’un scanner ne devrait jamais vous demander de les confier. C’est pourquoi chaque étape — détection, filtrage, OCR et création du PDF — se déroule sur votre appareil.
+L’écosystème Aixuno
+Aixuno Scan fait partie de la famille d’outils Aixuno : convertisseur Markdown, outils d’image Pixkit, compression de fichiers, utilitaires PDF, détourage IA, restauration de vieilles photos et suppression de filigrane vidéo. Chaque outil est gratuit, sans compte, et traite vos fichiers localement dès que la tâche le permet.
+
+---
+
+## Journal des modifications | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/changelog.html
+Summary: Les nouveautés d’Aixuno Scan — notes de version et mises à jour.
+
+Journal des modifications
+Dernière mise à jour : novembre 2026
+Novembre 2026
+Ajout de la barre de navigation inter-sites Aixuno, pour rejoindre chaque outil de l’écosystème depuis n’importe quelle page.
+Ajout de l’interface française/allemande et de l’OCR coréen.
+Ajout des pages À propos, Contact, Confidentialité, Conditions, Avertissement et Journal.
+Retrait de l’entrée « AI Tools » retirée et mise à jour de tous les liens de l’écosystème.
+Première version
+Détection automatique des bords avec ajustement manuel des coins.
+Cinq filtres d’amélioration, dont Couleur magique et N&B.
+OCR sur l’appareil pour l’anglais et le chinois simplifié.
+Export PDF multipage, PNG et ZIP — tout traité localement.
+Capture photo et support mobile complet.
+
+---
+
+## Nous contacter | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/contact.html
+Summary: Écrivez à l’équipe Aixuno Scan : questions, retours ou idées de partenariat.
+
+Nous contacter
+Dernière mise à jour : novembre 2026
+Nous lisons chaque message et répondons généralement sous quelques jours.
+E-mail
+hello@aixuno.com
+Retours
+Un bug repéré, une idée de fonction ? Indiquez le navigateur et l’appareil utilisés et joignez si possible un scan d’exemple — merci d’éviter les documents privés ou sensibles.
+
+---
+
+## Avertissement | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/disclaimer.html
+Summary: Avertissement d’Aixuno Scan — qualité du scan, précision OCR et documents juridiques.
+
+Avertissement
+Dernière mise à jour : novembre 2026
+Qualité du scan
+La détection automatique des bords, la correction de perspective et les filtres sont des algorithmes au mieux-effort. Les résultats dépendent de l’éclairage, de la qualité de l’appareil et de l’état du document. Vérifiez toujours le résultat avant de vous fier à un scan.
+Précision de l’OCR
+L’OCR sur l’appareil est une commodité puissante, mais pas parfaite. Le texte reconnu peut contenir des erreurs, surtout pour l’écriture manuscrite, les pages à faible contraste ou les polices inhabituelles. Relisez les résultats OCR avant de les utiliser dans un contexte juridique, financier ou académique.
+Pas un conseil juridique
+Rien sur ce site ne constitue un conseil juridique. Si vous scannez des contrats, des pièces d’identité ou d’autres documents à valeur juridique, consultez un professionnel qualifié sur les exigences qui s’appliquent à vous.
+Liens externes
+Les liens vers d’autres outils Aixuno ou des sites tiers sont fournis par commodité. Nous ne sommes pas responsables du contenu ou des pratiques des sites externes.
+
+---
+
+## Guides de numérisation — scan téléphone, OCR, ombres, PDF multipage
+
+URL: https://scan.aixuno.com/fr/guides/
+Summary: Guides pratiques d’Aixuno Scan : numériser du papier en PDF au téléphone, convertir les scans en texte avec l’OCR, scanner des cartes d’identité, supprimer les ombres, fusionner les pages.
+
+Guides de numérisation
+Mis à jour en novembre 2026 · 5 guides
+Transformer du papier en vrai scan avec un téléphone dépend rarement de l’appli — ce qui compte, c’est l’éclairage, le cadrage, le choix du filtre et l’organisation du fichier. Chacun de ces cinq guides part d’un cas réel, déroule le flux étape par étape et explique quoi faire quand ça déraille. Lisez-en un, puis ouvrez le scanner et essayez ; la plupart des gens sont à l’aise en dix minutes.
+Numériser des documents papier en PDF au téléphone
+Le flux complet de la prise de vue à l’export, plus trois détails qui rendent un scan professionnel.
+Lire →
+Convertir un scan en texte modifiable avec l’OCR
+Pourquoi les PDF image ne se copient pas, et cinq façons d’améliorer la précision de l’OCR.
+Lire →
+Scanner une carte d’identité au téléphone
+Éviter les reflets du plastifié, fusionner correctement les deux faces, partager les pièces d’identité en sécurité.
+Lire →
+Supprimer les ombres d’un scan
+D’où viennent les ombres, comment les éviter à la prise de vue, et quel filtre utiliser.
+Lire →
+Scanner plusieurs pages en un seul PDF
+Capture par lot, correction page à page, filtres cohérents et tailles de fichiers raisonnables.
+Lire →
+
+---
+
+## Scanner de documents en ligne gratuit — local, sans envoi | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/
+Summary: Transformez vos photos de téléphone en scans professionnels : détection des bords, filtres, OCR et PDF, 100% local, gratuit, sans inscription.
+
+Free Online Document Scanner
+that never uploads your files
+Turn phone photos into crisp, professional scans — auto edge detection,
+magic filters, OCR, and PDF/PNG export. 100% local, always free.
+No upload
+No sign-up
+No watermark
+Start scanning
+See how it works
+Works on phone & desktop · nothing to install
+Drop images here or click to browse
+JPG · PNG · WebP · multiple pages supported
+Use camera
+Your images are processed entirely on this device. Nothing is uploaded, ever.
+How it works
+From photo to PDF in three steps
+No learning curve — open the page, drop a photo, and download the result.
+1
+Add your photos
+Drop images, browse your files, or capture with your camera. Multiple pages are supported in one go.
+2
+Adjust & enhance
+Edges are detected automatically — fine-tune the corners, then pick a filter like Magic Color or B&W for a crisp, scanner-like look.
+3
+Export or OCR
+Download a clean multi-page PDF, save pages as PNG or ZIP, or run on-device OCR and export the text.
+Use cases
+What will you scan today?
+From paperwork to lecture notes — if you can photograph it, you can scan it.
+🪪
+IDs & certificates
+Passports, diplomas, licenses — kept on your device, never in the cloud.
+📄
+Contracts & forms
+Sign, scan, and email back without a trip to the office scanner.
+📝
+Lecture notes
+B&W filter makes handwritten pages crisp, then OCR turns them into text.
+🧾
+Receipts & invoices
+Snap receipts for expenses — export a multi-page PDF for bookkeeping.
+🧑‍🏫
+Whiteboards
+Capture meeting notes before they're wiped — perspective is fixed automatically.
+📚
+Books & pages
+Digitize a recipe or a passage — A4 mode keeps every page consistent.
+Features
+Everything a scanner app does — without the upload
+Auto edge detection
+The paper is found automatically — even at an angle, on a cluttered desk, or under uneven light.
+Perspective correction
+Tilted shots are straightened into a flat, top-down view. Choose auto sizing or lock to A4.
+5 enhancement filters
+Magic Color removes shadows, B&W binarizes for maximum legibility — plus grayscale and brighten.
+On-device OCR
+Recognize English and Chinese text locally and export it as .txt or .md — ready for your notes or editor.
+PDF · PNG · ZIP export
+One clean multi-page PDF, single-page PNGs, or a ZIP of all pages — free, with no watermark.
+100% local processing
+Detection, filters, OCR, and PDF creation all run in your browser. Contracts and IDs never leave your device.
+100%local processing
+0bytes uploaded
+5enhancement filters
+∞scans, no page limits
+Compare
+Why not a cloud scanner app?
+Popular scanner apps upload your documents to their servers. Here's the difference.
+Capability
+Aixuno Scan
+Cloud scanner apps
+Office scanner
+Files leave your device
+✕ never
+Uploaded to cloud
+—
+Free, no watermark
+Yes
+Subscription / watermarks
+Hardware + software cost
+OCR runs locally
+Yes, on your device
+Server-side
+Often none
+PDF / PNG / ZIP export
+All included
+PDF only, paid tiers
+Via vendor software
+Works in any browser
+Phone & desktop
+Requires app install
+Requires drivers
+Safe for sensitive documents
+Ideal
+Read their privacy policy
+OK
+Your documents stay on your device
+Unlike cloud scanners, Aixuno Scan has no server to send anything to. Every step —
+from edge detection to OCR — runs locally in your browser tab.
+No accounts, no sign-ups, no tracking of your documents
+Works offline after the first load (OCR models cached by your browser)
+Suitable for contracts, IDs, medical records and other sensitive material
+Aixuno ecosystem
+Eight free tools, one ecosystem
+Scanning is just one of them — every tool is free, account-free, and processes locally whenever possible.
+MDMarkdownTurn AI answers into Word, PDF and clean Markdown.↗
+IMGImage Batch ProcessingBatch convert, resize and optimize images.↗
+ZIPFile CompressShrink images and documents for faster sharing.↗
+PDFPDF ToolsFocused, browser-based PDF utilities.↗
+BGAI CutoutRemove image backgrounds with AI.↗
+DOCDocument ScanPhone photos into crisp scanned PDFs with local OCR.
+IDID Photo MakerCreate standard ID photos with background and size presets.↗
+FIXPhoto RestoreRestore old photos free — local fixes plus AI deep restoration.↗
+WMWatermark RemoverRemove watermarks from videos you own.↗
+DEVDev Utilities40+ browser tools — MD5, hashes, JSON, QR codes and more.→
+FAQ
+Frequently asked questions
+Is Aixuno Scan really free?
+Yes. All features of Aixuno Scan (scan.aixuno.com) — including OCR, PDF and image export — are free, with no watermark and no sign-up.
+Are my documents uploaded to a server?
+No. Aixuno Scan (scan.aixuno.com) runs edge detection, enhancement, OCR, and PDF creation entirely in your browser — you can even disconnect from the internet after the page loads.
+What image formats can I scan?
+JPG, PNG, and WebP from any source — photos from your phone, screenshots, or files. You can also capture pages directly with your device camera.
+What can I export?
+A multi-page PDF, single-page PNG images, a ZIP of all pages, and OCR text as .txt or .md. All exports are watermark-free.
+Which languages does OCR support?
+English and Simplified Chinese (with English mixed in) are available today, with more planned. Recognition runs on your device.
+Does it work on my phone?
+Yes — the layout is fully responsive and camera capture works on mobile browsers (HTTPS required, which any hosted site provides).
+Can I use the scans commercially?
+Yes. Your scans are your documents — export and use them however you like. We claim no rights over anything you process.
+How is this different from CamScanner?
+No cloud upload, no account, no watermark, and no subscription. The trade-off: advanced AI retouching (moiré removal, finger occlusion restoration) is not available — core scanning and OCR are.
+Ready to scan your first document?
+Free · local · no sign-up. It takes about 20 seconds.
+Start scanning now
+Your scan
+OCR language
+Add pages
+Clear all
+Download images
+Download PDF
+Recognized text
+✕
+Copy
+Download .txt
+Download .md
+Cancel
+Done
+Preview
+Auto
+A4
+✕
+Processing…
+
+FAQ:
+Q: Scanner de documents en ligne gratuit | Aixuno Scan
+A: Yes. All features of Aixuno Scan (scan.aixuno.com) — including OCR, PDF and image export — are free, with no watermark and no sign-up.
+
+Q: Are my documents uploaded to a server?
+A: No. Aixuno Scan (scan.aixuno.com) runs edge detection, enhancement, OCR, and PDF creation entirely in your browser — you can even disconnect from the internet after the page loads.
+
+Q: What image formats can I scan?
+A: JPG, PNG, and WebP from any source — photos from your phone, screenshots, or files. You can also capture pages directly with your device camera.
+
+Q: What can I export?
+A: A multi-page PDF, single-page PNG images, a ZIP of all pages, and OCR text as .txt or .md. All exports are watermark-free.
+
+Q: Which languages does OCR support?
+A: English and Simplified Chinese (with English mixed in) are available today, with more planned. Recognition runs on your device.
+
+Q: Does it work on my phone?
+A: Yes — the layout is fully responsive and camera capture works on mobile browsers (HTTPS required, which any hosted site provides).
+
+Q: Can I use the scans commercially?
+A: Yes. Your scans are your documents — export and use them however you like. We claim no rights over anything you process.
+
+Q: How is this different from CamScanner?
+A: No cloud upload, no account, no watermark, and no subscription. The trade-off: advanced AI retouching (moiré removal, finger occlusion restoration) is not available — core scanning and OCR are.
+
+---
+
+## Politique de confidentialité | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/privacy.html
+Summary: Confidentialité d’Aixuno Scan — vos documents sont traités entièrement sur votre appareil. Aucun envoi, aucun compte, aucun suivi de vos fichiers.
+
+Politique de confidentialité
+Dernière mise à jour : novembre 2026
+Vos documents restent sur votre appareil
+Aixuno Scan n’a aucun serveur recevant vos fichiers. Chaque étape — détection des bords, correction de perspective, filtres, OCR et création du PDF — tourne localement dans votre onglet. Vos scans ne quittent jamais votre appareil.
+Ce que nous stockons
+Votre préférence de langue, enregistrée dans le localStorage du navigateur. Elle ne quitte jamais votre appareil.
+Les modèles OCR peuvent être mis en cache par votre navigateur, pour un fonctionnement hors ligne après le premier chargement.
+Ce que nous ne faisons pas
+Nous n’envoyons, ne stockons ni ne consultons vos documents ou scans.
+Nous n’exigeons ni compte, ni inscription, ni informations personnelles.
+Nous ne suivons pas le contenu de vos documents et n’en dressons aucun profil.
+Analytique
+Si des statistiques d’usage agrégées et anonymes sont activées, elles ne comptent que des vues de pages — jamais le contenu des documents, les noms de fichiers ou les images scannées.
+Contact
+Des questions sur cette politique ? Écrivez à hello@aixuno.com.
+
+---
+
+## Conditions d’utilisation | Aixuno Scan
+
+URL: https://scan.aixuno.com/fr/terms.html
+Summary: Conditions d’utilisation d’Aixuno Scan — scan local et gratuit, fourni en l’état.
+
+Conditions d’utilisation
+Dernière mise à jour : novembre 2026
+1. Le service
+Aixuno Scan est un scanner de documents gratuit dans le navigateur, fourni « en l’état », sans garantie d’aucune sorte. Nous pouvons modifier, suspendre ou interrompre tout ou partie du service à tout moment.
+2. Votre contenu
+Vos documents sont traités sur votre appareil et ne nous sont jamais transmis. Vous conservez tous les droits sur tout ce que vous scannez, exportez ou créez avec l’outil. Nous ne revendiquons aucune propriété sur votre contenu.
+3. Usage acceptable
+Vous acceptez de ne pas utiliser Aixuno Scan pour traiter des contenus auxquels vous n’avez pas droit, ni pour enfreindre une loi applicable. L’usage automatisé abusif du site ou les tentatives de perturbation de sa disponibilité sont interdits.
+4. Limitation de responsabilité
+Dans la mesure permise par la loi, Aixuno n’est pas responsable des dommages, pertes de données ou préjudices liés à l’utilisation ou à l’impossibilité d’utiliser ce service. Conservez toujours vos propres sauvegardes des documents importants.
+5. Modifications
+Nous pouvons mettre à jour ces conditions ponctuellement. La poursuite de l’utilisation du service après l’entrée en vigueur des modifications vaut acceptation des conditions révisées.
 
 ---
 

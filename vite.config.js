@@ -49,6 +49,22 @@ const pages = [
   'ko/guides/scan-id-card',
   'ko/guides/remove-shadow-clear',
   'ko/guides/multi-page-pdf',
+  'fr/index',
+  'fr/about',
+  'fr/contact',
+  'fr/privacy',
+  'fr/terms',
+  'fr/disclaimer',
+  'fr/changelog',
+  'fr/guides/index',
+  'de/index',
+  'de/about',
+  'de/contact',
+  'de/privacy',
+  'de/terms',
+  'de/disclaimer',
+  'de/changelog',
+  'de/guides/index',
 ];
 
 export default defineConfig({
