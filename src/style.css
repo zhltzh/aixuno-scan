@@ -132,6 +132,25 @@ body {
 }
 
 @media (max-width: 760px) {
+  /* 移动端顶栏：徽章文字与语言组换行，避免横向溢出（真凶实测 .topbar-right/.lang-switch） */
+  .topbar {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .topbar-right {
+    margin-left: auto;
+    white-space: normal;
+  }
+  .privacy-badge span:last-child {
+    display: none;
+  }
+  /* 语言胶囊组本身 317px 宽仍会溢出 3px：缩字号与内边距收纳进 375
+     （提高特异性：主 .lang-btn 规则在此断点之后，同优先级会被源顺序覆盖） */
+  .topbar .lang-switch .lang-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
   .site-net__brand {
     display: none;
   }
