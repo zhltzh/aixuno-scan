@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "setup:ocr": "node scripts/setup-ocr.mjs",
-    "build": "vite build && node scripts/gen-llms-full.mjs",
+    "build": "vite build && node scripts/gen-llms-full.mjs && node scripts/seo-lint.mjs dist",
     "preview": "vite preview",
     "test": "vitest run"
   },
