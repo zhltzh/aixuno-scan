@@ -3,7 +3,7 @@
 > Free local-first document scanner: turn phone photos into crisp PDFs with edge detection, enhancement filters and on-device OCR. Documents are processed in the browser and are never uploaded to an Aixuno server.
 > Full text of every public page on https://scan.aixuno.com, generated for language models.
 > The condensed index is at https://scan.aixuno.com/llms.txt.
-> Generated 2026-12-15. 98 pages (English, Chinese zh/, Japanese ja/ and Korean ko/ editions).
+> Generated 2026-12-16. 98 pages (English, Chinese zh/, Japanese ja/ and Korean ko/ editions).
 
 ## Contents
 
@@ -16,7 +16,7 @@
 - [Kontakt | Aixuno Scan](https://scan.aixuno.com/de/contact.html)
 - [Haftungsausschluss | Aixuno Scan](https://scan.aixuno.com/de/disclaimer.html)
 - [Anleitungen zum Scannen — Handy-Scan, OCR, Schatten, mehrseitiges PDF](https://scan.aixuno.com/de/guides/)
-- [Kostenloser Online-Dokumentenscanner — lokal, ohne Upload | Aixuno Scan](https://scan.aixuno.com/de/)
+- [Kostenloser Online-Dokumentenscanner — lokal, ohne Upload | Aixuno](https://scan.aixuno.com/de/)
 - [Datenschutzerklärung | Aixuno Scan](https://scan.aixuno.com/de/privacy.html)
 - [Nutzungsbedingungen | Aixuno Scan](https://scan.aixuno.com/de/terms.html)
 - [Disclaimer | Aixuno Scan](https://scan.aixuno.com/disclaimer.html)
@@ -25,7 +25,7 @@
 - [Nous contacter | Aixuno Scan](https://scan.aixuno.com/fr/contact.html)
 - [Avertissement | Aixuno Scan](https://scan.aixuno.com/fr/disclaimer.html)
 - [Guides de numérisation — scan téléphone, OCR, ombres, PDF multipage](https://scan.aixuno.com/fr/guides/)
-- [Scanner de documents en ligne gratuit — local, sans envoi | Aixuno Scan](https://scan.aixuno.com/fr/)
+- [Scanner de documents en ligne gratuit — local, sans envoi | Aixuno](https://scan.aixuno.com/fr/)
 - [Politique de confidentialité | Aixuno Scan](https://scan.aixuno.com/fr/privacy.html)
 - [Conditions d’utilisation | Aixuno Scan](https://scan.aixuno.com/fr/terms.html)
 - [Document Scanning Guides - Phone Scan, OCR, Shadows, Multi-page PDF](https://scan.aixuno.com/guides/)
@@ -261,7 +261,7 @@ Lesen →
 
 ---
 
-## Kostenloser Online-Dokumentenscanner — lokal, ohne Upload | Aixuno Scan
+## Kostenloser Online-Dokumentenscanner — lokal, ohne Upload | Aixuno
 
 URL: https://scan.aixuno.com/de/
 Summary: Handyfotos in professionelle Scans verwandeln: Kantenerkennung, Filter, OCR und PDF, 100% lokal, kostenlos, ohne Anmeldung.
@@ -604,7 +604,7 @@ Lire →
 
 ---
 
-## Scanner de documents en ligne gratuit — local, sans envoi | Aixuno Scan
+## Scanner de documents en ligne gratuit — local, sans envoi | Aixuno
 
 URL: https://scan.aixuno.com/fr/
 Summary: Transformez vos photos de téléphone en scans professionnels : détection des bords, filtres, OCR et PDF, 100% local, gratuit, sans inscription.

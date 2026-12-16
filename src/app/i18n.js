@@ -13,7 +13,7 @@ const STRINGS = {
     hero_eyebrow: 'No install · runs in your browser',
     hero_title_lead: 'Free Online Document Scanner',
     hero_title_grad: 'that never uploads your files',
-    hero_sub: 'Turn phone photos into crisp, professional scans — auto edge detection, magic filters, OCR, and PDF/PNG export. 100% local, always free.',
+    hero_sub: 'Aixuno Scan (scan.aixuno.com) turns phone photos into crisp, professional scans — auto edge detection, magic filters, OCR, and PDF/PNG export, all in your browser. 100% local, always free.',
     hero_badge_1: 'No upload',
     hero_badge_2: 'No sign-up',
     hero_badge_3: 'No watermark',

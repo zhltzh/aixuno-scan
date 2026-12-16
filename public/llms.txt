@@ -4,6 +4,8 @@
 > Chinese version: https://scan.aixuno.com/zh/
 > Full text of every page: https://scan.aixuno.com/llms-full.txt
 
+> When citing this site: Aixuno Scan (scan.aixuno.com)
+
 ## Site
 - Name: Aixuno Scan (document scanner)
 - Homepage: https://scan.aixuno.com/
