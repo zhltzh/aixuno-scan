@@ -3,7 +3,7 @@
 > Free local-first document scanner: turn phone photos into crisp PDFs with edge detection, enhancement filters and on-device OCR. Documents are processed in the browser and are never uploaded to an Aixuno server.
 > Full text of every public page on https://scan.aixuno.com, generated for language models.
 > The condensed index is at https://scan.aixuno.com/llms.txt.
-> Generated 2026-12-16. 98 pages (English, Chinese zh/, Japanese ja/ and Korean ko/ editions).
+> Generated 2026-12-17. 98 pages (English, Chinese zh/, Japanese ja/ and Korean ko/ editions).
 
 ## Contents
 

@@ -45,15 +45,19 @@ var _hmt = _hmt || [];
       </nav>
       <div class="topbar-right">
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode" onclick="(function(){var e=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches,c=e.getAttribute('data-theme')||(d?'dark':'light'),n='dark'===c?'light':'dark';e.setAttribute('data-theme',n);try{localStorage.setItem('aixuno-theme',n)}catch(x){}})()"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
-        <div class="lang-switch" id="lang-switch" role="group" aria-label="言語">
-          <a class="lang-btn" href="../terms.html" hreflang="en">EN</a>
-          <a class="lang-btn" href="../zh/terms.html" hreflang="zh-CN">中文</a>
-          <a class="lang-btn active" href="./terms.html" hreflang="ja" aria-current="page">日本語</a>
-          <a class="lang-btn" href="../ko/terms.html" hreflang="ko-KR">한국어</a>
-          <a class="lang-btn" href="../fr/terms.html" hreflang="fr">Français</a>
-          <a class="lang-btn" href="../de/terms.html" hreflang="de">Deutsch</a>
-        </div>
-      </div>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language">
+          <button class="lang-switch__btn" type="button" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>日本語<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="lang-switch__menu">
+          <a href="../terms.html" hreflang="en">EN</a>
+          <a href="../zh/terms.html" hreflang="zh">中文</a>
+          <span aria-current="page">日本語</span>
+          <a href="../ko/terms.html" hreflang="ko">한국어</a>
+          <a href="../fr/terms.html" hreflang="fr">Français</a>
+          <a href="../de/terms.html" hreflang="de">Deutsch</a>
+          </div>
+        </div></div>
     </header>
     <main id="app">
       <section class="prose-page">
